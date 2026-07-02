@@ -1,0 +1,1708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Girlings & Co. – Chartered Certified Accountants | Nottinghamshire</title>
+  <meta name="description" content="Girlings & Co. are ACCA Chartered Certified Accountants based in Nottinghamshire. Expert tax, accounts, payroll and MTD advice for businesses and individuals." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #0d2545;
+      --navy-mid: #163460;
+      --navy-light: #1e4278;
+      --gold: #c9973a;
+      --gold-light: #e2b55a;
+      --gold-pale: #fdf4e3;
+      --white: #ffffff;
+      --off-white: #f8f9fc;
+      --slate: #4a5568;
+      --slate-light: #718096;
+      --border: #e2e8f0;
+      --text: #1a202c;
+      --green: #276749;
+      --green-light: #e6f4ed;
+      --amber: #b7571e;
+      --amber-light: #fef3e2;
+      --radius: 10px;
+      --radius-lg: 16px;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.05);
+      --shadow-md: 0 4px 16px rgba(0,0,0,0.10), 0 2px 6px rgba(0,0,0,0.06);
+      --shadow-lg: 0 10px 40px rgba(0,0,0,0.12), 0 4px 12px rgba(0,0,0,0.07);
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); line-height: 1.6; }
+
+    /* ─── ANNOUNCEMENT BAR ─── */
+    .ann-bar {
+      background: var(--navy);
+      color: rgba(255,255,255,0.92);
+      font-size: 0.8rem;
+      text-align: center;
+      padding: 9px 20px;
+      letter-spacing: 0.01em;
+    }
+    .ann-bar a { color: var(--gold-light); text-decoration: none; font-weight: 600; }
+    .ann-bar a:hover { text-decoration: underline; }
+
+    /* ─── NAVBAR ─── */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+    }
+    .nav-logo { display: flex; flex-direction: column; line-height: 1.2; text-decoration: none; }
+    .nav-logo-name { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; color: var(--navy); }
+    .nav-logo-sub { font-size: 0.67rem; color: var(--slate-light); letter-spacing: 0.06em; text-transform: uppercase; font-weight: 500; }
+    .nav-links { display: flex; align-items: center; gap: 6px; }
+    .nav-links a { font-size: 0.88rem; font-weight: 500; color: var(--slate); text-decoration: none; padding: 6px 12px; border-radius: 6px; transition: color 0.2s, background 0.2s; }
+    .nav-links a:hover { color: var(--navy); background: var(--off-white); }
+    .nav-right { display: flex; align-items: center; gap: 14px; }
+    .nav-phone { font-size: 0.88rem; font-weight: 600; color: var(--navy); text-decoration: none; }
+    .nav-phone:hover { color: var(--gold); }
+    .btn { display: inline-flex; align-items: center; gap: 6px; font-family: 'Inter', sans-serif; font-weight: 600; border-radius: 8px; cursor: pointer; text-decoration: none; transition: all 0.2s; border: none; }
+    .btn-gold { background: var(--gold); color: var(--white); padding: 10px 20px; font-size: 0.88rem; box-shadow: 0 2px 8px rgba(201,151,58,0.35); }
+    .btn-gold:hover { background: var(--gold-light); box-shadow: 0 4px 16px rgba(201,151,58,0.45); transform: translateY(-1px); }
+    .btn-outline { background: transparent; color: var(--navy); padding: 10px 20px; font-size: 0.88rem; border: 2px solid var(--navy); }
+    .btn-outline:hover { background: var(--navy); color: var(--white); }
+    .btn-white { background: var(--white); color: var(--navy); padding: 14px 28px; font-size: 0.95rem; box-shadow: var(--shadow-md); }
+    .btn-white:hover { background: var(--off-white); transform: translateY(-1px); }
+    .btn-gold-lg { background: var(--gold); color: var(--white); padding: 14px 28px; font-size: 0.95rem; box-shadow: 0 4px 20px rgba(201,151,58,0.4); }
+    .btn-gold-lg:hover { background: var(--gold-light); transform: translateY(-1px); box-shadow: 0 6px 24px rgba(201,151,58,0.5); }
+
+    /* ─── HERO ─── */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 60%, #1a3a6e 100%);
+      position: relative;
+      overflow: hidden;
+      padding: 100px 24px 90px;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -120px; right: -160px;
+      width: 600px; height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(201,151,58,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -80px; left: -100px;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,255,255,0.04) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-inner { max-width: 1200px; margin: 0 auto; position: relative; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(201,151,58,0.18);
+      border: 1px solid rgba(201,151,58,0.4);
+      color: var(--gold-light);
+      font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+      padding: 6px 14px; border-radius: 20px; margin-bottom: 28px;
+    }
+    .hero-badge::before { content: '●'; font-size: 0.55rem; color: var(--gold); }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.2;
+      max-width: 720px;
+      margin-bottom: 22px;
+    }
+    .hero h1 em { color: var(--gold-light); font-style: normal; }
+    .hero-sub {
+      font-size: 1.1rem;
+      color: rgba(255,255,255,0.78);
+      max-width: 580px;
+      margin-bottom: 40px;
+      line-height: 1.7;
+    }
+    .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 56px; }
+    .hero-trust { display: flex; gap: 32px; flex-wrap: wrap; }
+    .trust-item { display: flex; align-items: center; gap: 10px; }
+    .trust-item-icon { font-size: 1.3rem; }
+    .trust-item-text { color: rgba(255,255,255,0.72); font-size: 0.84rem; line-height: 1.3; }
+    .trust-item-text strong { color: var(--white); display: block; font-size: 1rem; font-weight: 700; }
+
+    /* ─── SOCIAL PROOF BAR ─── */
+    .proof-bar { background: var(--gold-pale); border-top: 3px solid var(--gold); border-bottom: 1px solid #edd8a0; }
+    .proof-bar-inner {
+      max-width: 1200px; margin: 0 auto; padding: 22px 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+    }
+    .proof-item { display: flex; align-items: center; gap: 10px; }
+    .proof-stars { color: #e6a800; font-size: 1.1rem; letter-spacing: 2px; }
+    .proof-text { font-size: 0.9rem; font-weight: 600; color: var(--navy); }
+    .proof-text span { font-weight: 400; color: var(--slate); }
+    .proof-sep { width: 1px; height: 36px; background: var(--border); }
+
+    /* ─── QUICK UPDATES ─── */
+    .updates-ticker {
+      background: var(--navy-light);
+      padding: 12px 24px;
+      overflow: hidden;
+    }
+    .updates-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: 16px; }
+    .updates-label { background: var(--gold); color: white; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px; border-radius: 4px; white-space: nowrap; flex-shrink: 0; }
+    .updates-scroll { display: flex; gap: 32px; overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none; }
+    .updates-scroll::-webkit-scrollbar { display: none; }
+    .update-chip { display: flex; align-items: center; gap: 8px; white-space: nowrap; color: rgba(255,255,255,0.88); font-size: 0.82rem; }
+    .update-chip .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); flex-shrink: 0; }
+
+    /* ─── SECTIONS ─── */
+    section { padding: 80px 24px; }
+    .section-inner { max-width: 1200px; margin: 0 auto; }
+    .section-label { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+    .section-title { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 3.5vw, 2.6rem); font-weight: 700; color: var(--navy); margin-bottom: 16px; line-height: 1.25; }
+    .section-sub { font-size: 1.05rem; color: var(--slate); max-width: 620px; line-height: 1.7; }
+    .section-header { margin-bottom: 52px; }
+    .section-header.center { text-align: center; }
+    .section-header.center .section-sub { margin: 0 auto; }
+
+    /* ─── SERVICES GRID ─── */
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; }
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      transition: all 0.25s;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      opacity: 0;
+      transition: opacity 0.25s;
+    }
+    .service-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-3px); border-color: transparent; }
+    .service-card:hover::before { opacity: 1; }
+    .service-icon { font-size: 2rem; margin-bottom: 16px; display: block; }
+    .service-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+    .service-card p { font-size: 0.88rem; color: var(--slate); line-height: 1.65; margin-bottom: 20px; }
+    .service-link { font-size: 0.85rem; font-weight: 600; color: var(--gold); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; transition: gap 0.2s; }
+    .service-link:hover { gap: 8px; }
+
+    /* ─── MTD SECTION ─── */
+    .mtd-section { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); }
+    .mtd-inner { max-width: 1200px; margin: 0 auto; }
+    .mtd-section .section-title { color: var(--white); }
+    .mtd-section .section-sub { color: rgba(255,255,255,0.75); }
+    .mtd-section .section-label { color: var(--gold-light); }
+    .mtd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+    .mtd-timeline { margin-top: 40px; }
+    .timeline-item { display: flex; gap: 20px; padding-bottom: 32px; position: relative; }
+    .timeline-item:not(:last-child)::after {
+      content: ''; position: absolute; left: 19px; top: 40px; bottom: 0; width: 2px;
+      background: rgba(255,255,255,0.15);
+    }
+    .timeline-dot {
+      width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 700;
+      position: relative; z-index: 1;
+    }
+    .timeline-dot.active { background: var(--gold); color: var(--white); box-shadow: 0 0 0 4px rgba(201,151,58,0.25); }
+    .timeline-dot.upcoming { background: rgba(255,255,255,0.12); color: rgba(255,255,255,0.6); border: 1px solid rgba(255,255,255,0.2); }
+    .timeline-content { padding-top: 6px; }
+    .timeline-date { font-size: 0.78rem; font-weight: 600; color: var(--gold-light); letter-spacing: 0.04em; margin-bottom: 4px; }
+    .timeline-title { font-size: 1rem; font-weight: 600; color: var(--white); margin-bottom: 4px; }
+    .timeline-desc { font-size: 0.85rem; color: rgba(255,255,255,0.65); line-height: 1.5; }
+    .mtd-features { display: flex; flex-direction: column; gap: 20px; margin-top: 40px; }
+    .mtd-feat {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      display: flex; gap: 16px; align-items: flex-start;
+    }
+    .mtd-feat-icon { font-size: 1.6rem; flex-shrink: 0; }
+    .mtd-feat h4 { font-size: 0.95rem; font-weight: 600; color: var(--white); margin-bottom: 4px; }
+    .mtd-feat p { font-size: 0.84rem; color: rgba(255,255,255,0.65); line-height: 1.55; }
+    .mtd-cta { margin-top: 36px; }
+
+    /* ─── TAX RATES ─── */
+    .rates-section { background: var(--off-white); }
+    .rates-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+    .rate-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    .rate-card-header { background: var(--navy); padding: 16px 20px; display: flex; align-items: center; gap: 10px; }
+    .rate-card-header .icon { font-size: 1.3rem; }
+    .rate-card-header h3 { font-size: 0.95rem; font-weight: 600; color: var(--white); }
+    .rate-card-body { padding: 4px 0; }
+    .rate-row { display: flex; justify-content: space-between; align-items: center; padding: 11px 20px; border-bottom: 1px solid var(--border); font-size: 0.87rem; }
+    .rate-row:last-child { border-bottom: none; }
+    .rate-row .label { color: var(--slate); }
+    .rate-row .value { font-weight: 600; color: var(--navy); }
+    .rate-row.changed .value { color: var(--amber); }
+    .rate-row.changed::after { content: 'changed'; font-size: 0.67rem; font-weight: 700; color: var(--amber); background: var(--amber-light); padding: 2px 6px; border-radius: 3px; margin-left: 8px; }
+
+    /* ─── TESTIMONIALS ─── */
+    .testimonials-section { background: var(--white); }
+    .testimonials-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 52px; gap: 24px; flex-wrap: wrap; }
+    .testimonials-rating {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 24px 28px;
+      text-align: center;
+      min-width: 180px;
+    }
+    .rating-score { font-size: 2.8rem; font-weight: 700; font-family: 'Playfair Display', serif; line-height: 1; }
+    .rating-stars { color: #f6c900; font-size: 1.2rem; margin: 6px 0; }
+    .rating-count { font-size: 0.8rem; color: rgba(255,255,255,0.7); }
+    .rating-badge { font-size: 0.75rem; font-weight: 600; color: var(--gold-light); margin-top: 8px; }
+    .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
+    .testimonial-card {
+      background: var(--off-white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      transition: box-shadow 0.25s;
+    }
+    .testimonial-card:hover { box-shadow: var(--shadow-md); }
+    .testimonial-stars { color: #f6c900; font-size: 1rem; margin-bottom: 14px; }
+    .testimonial-text { font-size: 0.9rem; color: var(--slate); line-height: 1.7; margin-bottom: 20px; font-style: italic; }
+    .testimonial-text::before { content: '"'; font-family: 'Playfair Display', serif; font-size: 3rem; color: var(--gold); line-height: 0; vertical-align: -0.5em; margin-right: 4px; }
+    .testimonial-author { display: flex; align-items: center; gap: 12px; }
+    .testimonial-avatar {
+      width: 42px; height: 42px; border-radius: 50%;
+      background: var(--navy); color: var(--white);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 0.88rem; flex-shrink: 0;
+    }
+    .testimonial-name { font-weight: 700; font-size: 0.9rem; color: var(--navy); }
+    .testimonial-meta { font-size: 0.78rem; color: var(--slate-light); }
+    .testimonials-cta { text-align: center; margin-top: 44px; }
+
+    /* ─── NEWS ─── */
+    .news-section { background: var(--off-white); }
+    .news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+    .news-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      transition: all 0.22s;
+      text-decoration: none;
+    }
+    .news-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+    .news-date { font-size: 0.76rem; font-weight: 600; color: var(--gold); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+    .news-card h3 { font-size: 0.95rem; font-weight: 600; color: var(--navy); line-height: 1.45; }
+
+    /* ─── FACTSHEETS ─── */
+    .factsheets-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+    .factsheet-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex; align-items: center; gap: 14px;
+      text-decoration: none;
+      transition: all 0.22s;
+      cursor: pointer;
+    }
+    .factsheet-card:hover { box-shadow: var(--shadow-md); border-color: var(--gold); transform: translateY(-2px); }
+    .factsheet-icon { font-size: 1.6rem; flex-shrink: 0; }
+    .factsheet-name { font-size: 0.88rem; font-weight: 600; color: var(--navy); }
+    .factsheet-arr { color: var(--gold); font-size: 0.9rem; margin-left: auto; flex-shrink: 0; }
+    .factsheets-promo {
+      background: var(--navy);
+      border-radius: var(--radius-lg);
+      padding: 36px 40px;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+      margin-top: 32px;
+    }
+    .factsheets-promo h3 { font-family: 'Playfair Display', serif; font-size: 1.35rem; color: var(--white); margin-bottom: 6px; }
+    .factsheets-promo p { font-size: 0.9rem; color: rgba(255,255,255,0.72); }
+
+    /* ─── HELPSHEETS ─── */
+    .helpsheets-section { background: var(--off-white); }
+    .helpsheets-list { display: flex; flex-direction: column; gap: 12px; }
+    .helpsheet-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 24px;
+      display: flex; align-items: center; gap: 16px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .helpsheet-item:hover { box-shadow: var(--shadow-md); border-color: var(--gold); transform: translateX(4px); }
+    .helpsheet-icon { font-size: 1.4rem; flex-shrink: 0; }
+    .helpsheet-text h4 { font-size: 0.95rem; font-weight: 600; color: var(--navy); margin-bottom: 2px; }
+    .helpsheet-text p { font-size: 0.82rem; color: var(--slate-light); }
+    .helpsheet-arr { color: var(--gold); margin-left: auto; font-size: 1.1rem; flex-shrink: 0; }
+
+    /* ─── OFFICES ─── */
+    .offices-section { background: var(--navy); }
+    .offices-section .section-title { color: var(--white); }
+    .offices-section .section-label { color: var(--gold-light); }
+    .offices-section .section-sub { color: rgba(255,255,255,0.72); }
+    .offices-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .office-card {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+    }
+    .office-name { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--gold-light); margin-bottom: 24px; display: flex; align-items: center; gap: 10px; }
+    .office-detail { display: flex; gap: 14px; margin-bottom: 16px; }
+    .office-detail-icon { font-size: 1.1rem; flex-shrink: 0; margin-top: 2px; }
+    .office-detail-text { font-size: 0.88rem; color: rgba(255,255,255,0.75); line-height: 1.55; }
+    .office-detail-text strong { color: var(--white); display: block; }
+    .office-detail-text a { color: rgba(255,255,255,0.85); text-decoration: none; }
+    .office-detail-text a:hover { color: var(--gold-light); }
+    .partners-bar { margin-top: 60px; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 40px; text-align: center; }
+    .partners-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.45); margin-bottom: 28px; }
+    .partners-logos { display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap; }
+    .partner-badge {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 8px;
+      padding: 10px 20px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.7);
+      letter-spacing: 0.04em;
+    }
+
+    /* ─── CONTACT FORM ─── */
+    .contact-section { background: var(--off-white); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 60px; align-items: start; }
+    .contact-info { }
+    .contact-info h2 { font-family: 'Playfair Display', serif; font-size: 1.9rem; color: var(--navy); margin-bottom: 16px; }
+    .contact-info p { font-size: 0.93rem; color: var(--slate); line-height: 1.7; margin-bottom: 32px; }
+    .contact-method { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 20px; }
+    .contact-method-icon { width: 42px; height: 42px; background: var(--navy); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; }
+    .contact-method-text strong { display: block; font-size: 0.82rem; font-weight: 600; color: var(--navy); margin-bottom: 2px; }
+    .contact-method-text a, .contact-method-text span { font-size: 0.9rem; color: var(--slate); text-decoration: none; }
+    .contact-method-text a:hover { color: var(--gold); }
+    .next-steps { margin-top: 36px; background: var(--gold-pale); border: 1px solid #edd8a0; border-radius: var(--radius); padding: 22px 24px; }
+    .next-steps h4 { font-size: 0.9rem; font-weight: 700; color: var(--navy); margin-bottom: 14px; }
+    .step-item { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; font-size: 0.85rem; color: var(--slate); }
+    .step-num { width: 22px; height: 22px; background: var(--gold); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+
+    /* Form */
+    .form-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      padding: 40px;
+    }
+    .form-card h3 { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--navy); margin-bottom: 6px; }
+    .form-card .form-sub { font-size: 0.85rem; color: var(--slate-light); margin-bottom: 28px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { margin-bottom: 18px; }
+    .form-group label { display: block; font-size: 0.82rem; font-weight: 600; color: var(--navy); margin-bottom: 6px; }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      color: var(--text);
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      padding: 11px 14px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      outline: none;
+      appearance: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(13,37,69,0.1);
+    }
+    .form-group textarea { resize: vertical; min-height: 90px; }
+    .form-radio-group { display: flex; gap: 16px; flex-wrap: wrap; }
+    .form-radio { display: flex; align-items: center; gap: 7px; cursor: pointer; font-size: 0.87rem; color: var(--slate); }
+    .form-radio input { width: auto; }
+    .form-submit { margin-top: 8px; }
+    .form-submit .btn-gold { width: 100%; justify-content: center; padding: 14px 24px; font-size: 0.95rem; }
+    .form-note { font-size: 0.76rem; color: var(--slate-light); margin-top: 10px; text-align: center; }
+
+    /* ─── FOOTER ─── */
+    .footer { background: #08192e; color: rgba(255,255,255,0.7); }
+    .footer-inner { max-width: 1200px; margin: 0 auto; padding: 60px 24px 28px; }
+    .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+    .footer-brand { }
+    .footer-logo-name { font-family: 'Playfair Display', serif; font-size: 1.25rem; color: var(--white); margin-bottom: 4px; }
+    .footer-logo-sub { font-size: 0.75rem; color: rgba(255,255,255,0.45); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 16px; }
+    .footer-desc { font-size: 0.85rem; line-height: 1.65; color: rgba(255,255,255,0.55); max-width: 280px; }
+    .footer-acca { display: inline-block; margin-top: 16px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; padding: 6px 12px; font-size: 0.78rem; font-weight: 600; color: rgba(255,255,255,0.65); letter-spacing: 0.04em; }
+    .footer-col h4 { font-size: 0.82rem; font-weight: 700; color: var(--white); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 16px; }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 10px; }
+    .footer-col ul li a { font-size: 0.86rem; color: rgba(255,255,255,0.55); text-decoration: none; transition: color 0.2s; }
+    .footer-col ul li a:hover { color: var(--gold-light); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .footer-bottom-left { font-size: 0.8rem; color: rgba(255,255,255,0.4); }
+    .footer-bottom-links { display: flex; gap: 20px; }
+    .footer-bottom-links a { font-size: 0.8rem; color: rgba(255,255,255,0.45); text-decoration: none; }
+    .footer-bottom-links a:hover { color: var(--gold-light); }
+
+    /* ─── UTILITIES ─── */
+    .divider { height: 1px; background: var(--border); max-width: 1200px; margin: 0 auto; }
+    .tag-new { background: var(--amber-light); color: var(--amber); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 7px; border-radius: 3px; }
+    .highlight-box {
+      background: linear-gradient(135deg, var(--amber-light), #fff8f0);
+      border: 1px solid #f5c48a;
+      border-left: 4px solid var(--amber);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-top: 24px;
+      font-size: 0.88rem;
+      color: #6b3a0f;
+    }
+    .highlight-box strong { display: block; margin-bottom: 4px; font-size: 0.9rem; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 900px) {
+      .mtd-grid { grid-template-columns: 1fr; gap: 40px; }
+      .offices-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+      .footer-top { grid-template-columns: 1fr 1fr; gap: 32px; }
+      .nav-links { display: none; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .footer-top { grid-template-columns: 1fr; }
+      .hero { padding: 70px 20px 60px; }
+      section { padding: 60px 20px; }
+      .proof-bar-inner { flex-direction: column; align-items: flex-start; }
+      .proof-sep { display: none; }
+      .form-card { padding: 28px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="ann-bar">
+  🚨 MTD for Income Tax is now <strong>live</strong> — April 2026. Sole traders &amp; landlords earning over £50,000 must file quarterly.
+  <a href="#mtd">Find out what's changing →</a>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#">
+      <span class="nav-logo-name">Girlings &amp; Co.</span>
+      <span class="nav-logo-sub">Chartered Certified Accountants</span>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#mtd">MTD</a>
+      <a href="#tax-rates">Tax Rates</a>
+      <a href="#resources">Resources</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <a class="nav-phone" href="tel:01159214035">0115 921 4035</a>
+      <a class="btn btn-gold" href="#contact">Free Consultation</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-badge">Established 1990 · Nottinghamshire</div>
+    <h1>Expert accountancy that <em>works for you</em>, not just HMRC</h1>
+    <p class="hero-sub">Trusted by businesses and individuals across Nottinghamshire for over 35 years. We deliver clear, proactive advice — so you always pay the right tax, nothing more.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-gold-lg" href="#contact">Get a free consultation</a>
+      <a class="btn btn-white" href="#services">See our services</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-item">
+        <span class="trust-item-icon">⭐</span>
+        <div class="trust-item-text">
+          <strong>5.0 / 5.0</strong>43 verified reviews
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item-icon">🏆</span>
+        <div class="trust-item-text">
+          <strong>Ranked #1</strong>of 84 UK Accountants on FreeIndex
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item-icon">🎓</span>
+        <div class="trust-item-text">
+          <strong>ACCA Certified</strong>Chartered &amp; regulated
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-item-icon">📍</span>
+        <div class="trust-item-text">
+          <strong>2 local offices</strong>Ruddington &amp; Sutton-in-Ashfield
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF BAR -->
+<div class="proof-bar">
+  <div class="proof-bar-inner">
+    <div class="proof-item">
+      <div>
+        <div class="proof-stars">★★★★★</div>
+        <div class="proof-text">5.0 on FreeIndex <span>· 43 reviews</span></div>
+      </div>
+    </div>
+    <div class="proof-sep"></div>
+    <div class="proof-item">
+      <div class="proof-text">#1 Ranked <span>out of 84 Chartered Accountants</span></div>
+    </div>
+    <div class="proof-sep"></div>
+    <div class="proof-item">
+      <div class="proof-text">35+ Years <span>serving Nottinghamshire businesses</span></div>
+    </div>
+    <div class="proof-sep"></div>
+    <div class="proof-item">
+      <div class="proof-text">ACCA Certified <span>· Fully regulated &amp; insured</span></div>
+    </div>
+    <div class="proof-sep"></div>
+    <div class="proof-item">
+      <a class="btn btn-gold" href="#contact" style="font-size:0.83rem; padding:8px 16px;">Book free consultation →</a>
+    </div>
+  </div>
+</div>
+
+<!-- TICKER -->
+<div class="updates-ticker">
+  <div class="updates-inner">
+    <span class="updates-label">2026/27</span>
+    <div class="updates-scroll">
+      <span class="update-chip"><span class="dot"></span>Dividend tax rises to 10.75% basic rate</span>
+      <span class="update-chip"><span class="dot"></span>MTD mandatory from April 2026 for £50k+ earners</span>
+      <span class="update-chip"><span class="dot"></span>BADR rises to 18% CGT from 6 April 2026</span>
+      <span class="update-chip"><span class="dot"></span>Employer NI stays at 15% on earnings over £5,000/yr</span>
+      <span class="update-chip"><span class="dot"></span>Personal Allowance frozen at £12,570</span>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-label">What we do</div>
+      <h2 class="section-title">Everything you need, handled by experts</h2>
+      <p class="section-sub">From your first year in business to complex tax planning — one firm, one team, no handoffs.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="service-icon">🧾</span>
+        <h3>Self Assessment</h3>
+        <p>Personal tax returns prepared accurately and filed on time. We handle sole traders, directors, landlords, and anyone with complex income — including MTD quarterly submissions from April 2026.</p>
+        <a class="service-link" href="#contact">Get started →</a>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">🏢</span>
+        <h3>Company Accounts</h3>
+        <p>Statutory year-end accounts for limited companies, filed at Companies House and HMRC. We work to deadlines, flag issues early, and present accounts you can actually understand.</p>
+        <a class="service-link" href="#contact">Get started →</a>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">🏷️</span>
+        <h3>VAT Returns &amp; Registration</h3>
+        <p>VAT registration advice, return preparation, and MTD-compliant submission. We advise on the right VAT scheme — Flat Rate, Cash Accounting, or Standard — to minimise your liability.</p>
+        <a class="service-link" href="#contact">Get started →</a>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">💳</span>
+        <h3>Payroll</h3>
+        <p>Fully managed payroll including RTI submissions to HMRC, payslips, P60s, P11Ds, auto-enrolment pension management, and CIS deductions for construction contractors.</p>
+        <a class="service-link" href="#contact">Get started →</a>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">🚀</span>
+        <h3>Company Start-Ups</h3>
+        <p>Sole trader or limited company? We help you choose the right structure, handle all registrations, set up your accounting software, and give you a solid financial foundation from day one.</p>
+        <a class="service-link" href="#contact">Get started →</a>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">📊</span>
+        <h3>Tax Planning</h3>
+        <p>Proactive tax planning for individuals and businesses — income tax, corporation tax, capital gains, inheritance tax, and dividend strategy. We look ahead, not just backwards.</p>
+        <a class="service-link" href="#contact">Get started →</a>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">📋</span>
+        <h3>Bookkeeping &amp; Management Accounts</h3>
+        <p>Regular bookkeeping, bank reconciliation, and monthly or quarterly management accounts so you always know where your business stands. We work with Sage, Xero, QuickBooks, and FreeAgent.</p>
+        <a class="service-link" href="#contact">Get started →</a>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">💡</span>
+        <h3>Consultancy &amp; Business Advice</h3>
+        <p>Strategic business advice, cashflow forecasting, software implementation, MTD-readiness reviews, and restructuring support. A trusted sounding board for the decisions that matter.</p>
+        <a class="service-link" href="#contact">Get started →</a>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">🛡️</span>
+        <h3>Tax Investigation Insurance</h3>
+        <p>HMRC enquiries are costly even when you've done nothing wrong. Our insurance covers professional fees in the event of an HMRC enquiry — peace of mind at a modest annual cost.</p>
+        <a class="service-link" href="#contact">Get started →</a>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:44px;">
+      <a class="btn btn-outline" href="#contact">Not sure what you need? Book a free chat →</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- MTD SECTION -->
+<section class="mtd-section" id="mtd" style="padding: 80px 24px;">
+  <div class="mtd-inner">
+    <div class="mtd-grid">
+      <div>
+        <div class="section-label" style="color: var(--gold-light);">Making Tax Digital</div>
+        <h2 class="section-title" style="color: var(--white);">The biggest change to UK tax in a generation</h2>
+        <p class="section-sub" style="color: rgba(255,255,255,0.75);">Making Tax Digital for Income Tax replaces the annual Self Assessment return with quarterly digital submissions. If you're a sole trader or landlord, you need to act now.</p>
+        <div class="highlight-box" style="background: rgba(201,151,58,0.15); border-color: rgba(201,151,58,0.4); border-left-color: var(--gold); color: rgba(255,255,255,0.85);">
+          <strong style="color: var(--gold-light);">🚨 Active from 6 April 2026</strong>
+          Mandatory for sole traders and landlords with combined gross income above £50,000. The old annual return is gone for those affected.
+        </div>
+        <div class="mtd-timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot active">✓</div>
+            <div class="timeline-content">
+              <div class="timeline-date">6 April 2026 — Active now</div>
+              <div class="timeline-title">Income over £50,000</div>
+              <div class="timeline-desc">Sole traders and landlords with gross income above £50,000 from self-employment or property must use MTD-compatible software.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot upcoming">2</div>
+            <div class="timeline-content">
+              <div class="timeline-date">April 2027</div>
+              <div class="timeline-title">Extends to income over £30,000</div>
+              <div class="timeline-desc">The threshold drops, bringing significantly more sole traders and landlords into mandatory MTD.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot upcoming">3</div>
+            <div class="timeline-content">
+              <div class="timeline-date">April 2028</div>
+              <div class="timeline-title">Extends to income over £20,000</div>
+              <div class="timeline-desc">Final rollout covers the vast majority of self-employed taxpayers and landlords.</div>
+            </div>
+          </div>
+        </div>
+        <div class="mtd-cta">
+          <a class="btn btn-gold-lg" href="#contact">Talk to us about MTD →</a>
+        </div>
+      </div>
+      <div>
+        <div class="mtd-features">
+          <div class="mtd-feat">
+            <span class="mtd-feat-icon">💻</span>
+            <div>
+              <h4>HMRC-approved software required</h4>
+              <p>You must use compatible software such as Sage, Xero or QuickBooks to keep digital records and submit. HMRC will not provide a free filing portal for most taxpayers.</p>
+            </div>
+          </div>
+          <div class="mtd-feat">
+            <span class="mtd-feat-icon">📅</span>
+            <div>
+              <h4>Quarterly submissions + year-end declaration</h4>
+              <p>Four quarterly updates per year summarising income and expenses, plus an annual end-of-period statement and final declaration replacing your Self Assessment return.</p>
+            </div>
+          </div>
+          <div class="mtd-feat">
+            <span class="mtd-feat-icon">🤝</span>
+            <div>
+              <h4>We handle it all for you</h4>
+              <p>From software setup to quarterly filing — we take the complexity off your plate. You focus on running your business; we handle the compliance.</p>
+            </div>
+          </div>
+          <div class="mtd-feat">
+            <span class="mtd-feat-icon">💡</span>
+            <div>
+              <h4>Not sure if you're affected?</h4>
+              <p>We can review your 2024/25 return and confirm whether MTD applies to you now, from 2027, or 2028 — and set you up with the right software to stay compliant.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TAX RATES -->
+<section class="rates-section" id="tax-rates">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-label">2026/27 Tax Year</div>
+      <h2 class="section-title">Key Rates at a Glance</h2>
+      <p class="section-sub">The rates and allowances you need to know for the current tax year. Items in amber have changed from 2025/26.</p>
+    </div>
+    <div class="rates-grid">
+      <div class="rate-card">
+        <div class="rate-card-header"><span class="icon">🧾</span><h3>Income Tax</h3></div>
+        <div class="rate-card-body">
+          <div class="rate-row"><span class="label">Personal Allowance</span><span class="value">£12,570</span></div>
+          <div class="rate-row"><span class="label">Basic rate (20%)</span><span class="value">£12,571–£50,270</span></div>
+          <div class="rate-row"><span class="label">Higher rate (40%)</span><span class="value">£50,271–£125,140</span></div>
+          <div class="rate-row"><span class="label">Additional rate (45%)</span><span class="value">Over £125,140</span></div>
+        </div>
+      </div>
+      <div class="rate-card">
+        <div class="rate-card-header"><span class="icon">👷</span><h3>National Insurance</h3></div>
+        <div class="rate-card-body">
+          <div class="rate-row"><span class="label">Employee main rate</span><span class="value">8%</span></div>
+          <div class="rate-row"><span class="label">Employee upper rate</span><span class="value">2%</span></div>
+          <div class="rate-row"><span class="label">Employer rate</span><span class="value">15%</span></div>
+          <div class="rate-row"><span class="label">Employer threshold</span><span class="value">£5,000/yr</span></div>
+        </div>
+      </div>
+      <div class="rate-card">
+        <div class="rate-card-header"><span class="icon">📈</span><h3>Capital Gains Tax</h3></div>
+        <div class="rate-card-body">
+          <div class="rate-row"><span class="label">Basic rate</span><span class="value">18%</span></div>
+          <div class="rate-row"><span class="label">Higher rate</span><span class="value">24%</span></div>
+          <div class="rate-row changed"><span class="label">BADR / Investors' Relief</span><span class="value">18%</span></div>
+          <div class="rate-row"><span class="label">Annual exemption</span><span class="value">£3,000</span></div>
+        </div>
+      </div>
+      <div class="rate-card">
+        <div class="rate-card-header"><span class="icon">💰</span><h3>Dividend Tax</h3></div>
+        <div class="rate-card-body">
+          <div class="rate-row"><span class="label">Dividend allowance</span><span class="value">£500</span></div>
+          <div class="rate-row changed"><span class="label">Basic rate</span><span class="value">10.75%</span></div>
+          <div class="rate-row changed"><span class="label">Higher rate</span><span class="value">35.75%</span></div>
+          <div class="rate-row"><span class="label">Additional rate</span><span class="value">39.35%</span></div>
+        </div>
+      </div>
+      <div class="rate-card">
+        <div class="rate-card-header"><span class="icon">🏢</span><h3>Corporation Tax</h3></div>
+        <div class="rate-card-body">
+          <div class="rate-row"><span class="label">Small profits rate</span><span class="value">19%</span></div>
+          <div class="rate-row"><span class="label">Main rate</span><span class="value">25%</span></div>
+          <div class="rate-row"><span class="label">Small profits threshold</span><span class="value">£50,000</span></div>
+          <div class="rate-row"><span class="label">Marginal relief upper</span><span class="value">£250,000</span></div>
+        </div>
+      </div>
+      <div class="rate-card">
+        <div class="rate-card-header"><span class="icon">🏠</span><h3>Inheritance &amp; Pensions</h3></div>
+        <div class="rate-card-body">
+          <div class="rate-row"><span class="label">IHT nil-rate band</span><span class="value">£325,000</span></div>
+          <div class="rate-row"><span class="label">Residence nil-rate band</span><span class="value">£175,000</span></div>
+          <div class="rate-row"><span class="label">IHT rate</span><span class="value">40%</span></div>
+          <div class="rate-row"><span class="label">Pension annual allowance</span><span class="value">£60,000</span></div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:36px;">
+      <p style="font-size:0.83rem; color:var(--slate-light);">Rates correct for 2026/27. Personal allowance tapers above £100,000 income.</p>
+      <a class="btn btn-gold" href="#contact" style="margin-top:16px; display:inline-flex;">Get personalised tax advice →</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="testimonials">
+  <div class="section-inner">
+    <div class="testimonials-header">
+      <div>
+        <div class="section-label">Client Reviews</div>
+        <h2 class="section-title" style="margin-bottom:8px;">Trusted by hundreds of clients across Nottinghamshire</h2>
+        <p class="section-sub">Don't take our word for it — here's what our clients say.</p>
+      </div>
+      <div class="testimonials-rating">
+        <div class="rating-score">5.0</div>
+        <div class="rating-stars">★★★★★</div>
+        <div class="rating-count">Based on 43 reviews</div>
+        <div class="rating-badge">🏆 Ranked #1 of 84 Accountants</div>
+      </div>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">Offer a very professional service. Staff are efficient, helpful and friendly. Highly recommend them.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">IH</div>
+          <div>
+            <div class="testimonial-name">Irene Hardill</div>
+            <div class="testimonial-meta">Nottingham · November 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">Very helpful and quick — explains everything in layman's terms. Will definitely be using Adam next year.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">LW</div>
+          <div>
+            <div class="testimonial-name">Lee Wilson</div>
+            <div class="testimonial-meta">Nottingham · February 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">Great service from a local business — very friendly, efficient and helpful staff. Highly recommend them.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">AC</div>
+          <div>
+            <div class="testimonial-name">Anne Corcoran</div>
+            <div class="testimonial-meta">Ruddington · July 2024</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card" style="border-left: 3px solid var(--gold);">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">I've been using Girlings and Co for 15 years. Andrew and Adam always have time for you. They were my accountants from when we first started up until we turned over £5m — and I wouldn't use anybody else. Inexpensive, but don't confuse that with 'cheap' — quality is very important to them.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar" style="background:var(--gold);">LT</div>
+          <div>
+            <div class="testimonial-name">Lee Tuck</div>
+            <div class="testimonial-meta">Nottingham · 15-year client</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">After starting our own business we contacted Girling and Co who were extremely helpful in assisting us with everything we needed. They gave us the confidence that we had the correct support for our accounts, so we could concentrate on other areas of the business.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">MT</div>
+          <div>
+            <div class="testimonial-name">Michael Thompson</div>
+            <div class="testimonial-meta">Nottingham · Business start-up client</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">Andrew, Adam and the rest of the team are so professional in all aspects and always make time to answer questions across a broad spectrum. I deal with them from quite a distance but have never felt this to be a problem due to their customer focused approach.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">CJ</div>
+          <div>
+            <div class="testimonial-name">Colin Jones</div>
+            <div class="testimonial-meta">Brighton · Self-employed 8+ years</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonials-cta">
+      <a class="btn btn-outline" href="https://www.freeindex.co.uk" target="_blank" rel="noopener">Read all 43 reviews on FreeIndex →</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- NEWS -->
+<section class="news-section" id="news">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-label">Latest Updates</div>
+      <h2 class="section-title">Accountancy &amp; Tax News</h2>
+    </div>
+    <div class="news-grid">
+      <a class="news-card" href="#">
+        <div class="news-date">08 Jun 2026</div>
+        <h3>737,891 taxpayers file Self Assessment in April — a record high</h3>
+      </a>
+      <a class="news-card" href="#">
+        <div class="news-date">08 Jun 2026</div>
+        <h3>ICAEW urges taxpayers to sign up for MTD now</h3>
+      </a>
+      <a class="news-card" href="#">
+        <div class="news-date">08 Jun 2026</div>
+        <h3>Late payment legislation hailed as 'historic' by FSB</h3>
+      </a>
+      <a class="news-card" href="https://www.gov.uk/guidance/claiming-expenses-and-keeping-records-if-youre-a-childminder" target="_blank" rel="noopener">
+        <div class="news-date">GOV.UK Guide</div>
+        <h3>Claiming expenses and keeping records if you're a childminder</h3>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FACTSHEETS -->
+<section id="resources">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-label">Free Resources</div>
+      <h2 class="section-title">Factsheets &amp; Guides</h2>
+      <p class="section-sub">Browse our library of factsheets covering every area of tax and business finance — free to download.</p>
+    </div>
+    <div class="factsheets-grid">
+      <div class="factsheet-card" onclick="openModal('fs-capital')"><span class="factsheet-icon">📊</span><span class="factsheet-name">Capital Taxes</span><span class="factsheet-arr">→</span></div>
+      <div class="factsheet-card" onclick="openModal('fs-corporate')"><span class="factsheet-icon">🏢</span><span class="factsheet-name">Corporate &amp; Business Tax</span><span class="factsheet-arr">→</span></div>
+      <div class="factsheet-card" onclick="openModal('fs-employment-hr')"><span class="factsheet-icon">👥</span><span class="factsheet-name">Employment &amp; HR</span><span class="factsheet-arr">→</span></div>
+      <div class="factsheet-card" onclick="openModal('fs-employment-tax')"><span class="factsheet-icon">💼</span><span class="factsheet-name">Employment Tax</span><span class="factsheet-arr">→</span></div>
+      <div class="factsheet-card" onclick="openModal('fs-general-business')"><span class="factsheet-icon">📈</span><span class="factsheet-name">General Business</span><span class="factsheet-arr">→</span></div>
+      <div class="factsheet-card" onclick="openModal('fs-ict')"><span class="factsheet-icon">🖥️</span><span class="factsheet-name">ICT &amp; Digital / MTD</span><span class="factsheet-arr">→</span></div>
+      <div class="factsheet-card" onclick="openModal('fs-pensions')"><span class="factsheet-icon">🏦</span><span class="factsheet-name">Pensions</span><span class="factsheet-arr">→</span></div>
+      <div class="factsheet-card" onclick="openModal('fs-personal-tax')"><span class="factsheet-icon">🧾</span><span class="factsheet-name">Personal Tax</span><span class="factsheet-arr">→</span></div>
+      <div class="factsheet-card" onclick="openModal('fs-specialist')"><span class="factsheet-icon">🔬</span><span class="factsheet-name">Specialist Areas</span><span class="factsheet-arr">→</span></div>
+      <div class="factsheet-card" onclick="openModal('fs-startup')"><span class="factsheet-icon">🚀</span><span class="factsheet-name">Starting in Business</span><span class="factsheet-arr">→</span></div>
+      <div class="factsheet-card" onclick="openModal('fs-vat')"><span class="factsheet-icon">🏷️</span><span class="factsheet-name">VAT</span><span class="factsheet-arr">→</span></div>
+    </div>
+    <div class="factsheets-promo">
+      <div>
+        <h3>Can't find what you need?</h3>
+        <p>Contact us and we'll point you to the right resource or create a bespoke guide.</p>
+      </div>
+      <a class="btn btn-gold" href="#contact">Get in touch →</a>
+    </div>
+  </div>
+</section>
+
+<!-- HELPSHEETS -->
+<section class="helpsheets-section" id="helpsheets">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-label">Step-by-step Guides</div>
+      <h2 class="section-title">Helpsheets for Real Situations</h2>
+      <p class="section-sub">Plain-English guides to help you navigate specific tasks and decisions with confidence.</p>
+    </div>
+    <div class="helpsheets-list">
+      <div class="helpsheet-item" onclick="openModal('hs-software-training')">
+        <span class="helpsheet-icon">📱</span>
+        <div class="helpsheet-text"><h4>Accounting Software Training for MTD</h4><p>Step-by-step video guides for QuickBooks, Sage, Xero &amp; FreeAgent</p></div>
+        <span class="helpsheet-arr">→</span>
+      </div>
+      <div class="helpsheet-item" onclick="openModal('hs-mtd-setup')">
+        <span class="helpsheet-icon">🔗</span>
+        <div class="helpsheet-text"><h4>How to connect your HMRC account for MTD</h4><p>Authorise us as your agent &amp; get signed up — step by step</p></div>
+        <span class="helpsheet-arr">→</span>
+      </div>
+      <div class="helpsheet-item" onclick="openModal('hs-hammock')">
+        <span class="helpsheet-icon">🏠</span>
+        <div class="helpsheet-text"><h4>Using Hammock for landlord digital records</h4><p>Add properties, connect bank feeds &amp; stay MTD-compliant</p></div>
+        <span class="helpsheet-arr">→</span>
+      </div>
+      <div class="helpsheet-item" onclick="openModal('hs-self-assessment')">
+        <span class="helpsheet-icon">📋</span>
+        <div class="helpsheet-text"><h4>Completing your Self Assessment return</h4><p>What to include, deadlines and how to avoid common mistakes</p></div>
+        <span class="helpsheet-arr">→</span>
+      </div>
+      <div class="helpsheet-item" onclick="openModal('hs-sole-trader-ltd')">
+        <span class="helpsheet-icon">🤝</span>
+        <div class="helpsheet-text"><h4>Sole trader vs limited company</h4><p>Which structure saves you tax in 2026? Plain-English comparison</p></div>
+        <span class="helpsheet-arr">→</span>
+      </div>
+      <div class="helpsheet-item" onclick="openModal('hs-dividend-salary')">
+        <span class="helpsheet-icon">💷</span>
+        <div class="helpsheet-text"><h4>Dividend vs salary: what's most tax-efficient?</h4><p>Worked examples using 2026/27 rates to find your optimal mix</p></div>
+        <span class="helpsheet-arr">→</span>
+      </div>
+      <div class="helpsheet-item" onclick="openModal('hs-vat')">
+        <span class="helpsheet-icon">🧮</span>
+        <div class="helpsheet-text"><h4>VAT registration: when and how</h4><p>£90,000 threshold, voluntary registration benefits, and schemes</p></div>
+        <span class="helpsheet-arr">→</span>
+      </div>
+      <div class="helpsheet-item" onclick="openModal('hs-badr')">
+        <span class="helpsheet-icon">📦</span>
+        <div class="helpsheet-text"><h4>Selling your business: CGT and BADR</h4><p>Understanding Business Asset Disposal Relief after the April 2026 change</p></div>
+        <span class="helpsheet-arr">→</span>
+      </div>
+      <div class="helpsheet-item" onclick="openModal('hs-startup')">
+        <span class="helpsheet-icon">👶</span>
+        <div class="helpsheet-text"><h4>Starting a new business: your first year checklist</h4><p>Registration, record-keeping, first accounts and PAYE</p></div>
+        <span class="helpsheet-arr">→</span>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:36px;">
+      <p style="font-size:1rem; color:var(--slate); margin-bottom:20px;">Whether you're navigating MTD for the first time or planning a restructure, our team is here to help in plain English.</p>
+      <a class="btn btn-gold" href="#contact">Speak to an expert today →</a>
+    </div>
+  </div>
+</section>
+
+<!-- OFFICES -->
+<section class="offices-section" id="offices" style="padding: 80px 24px;">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="section-label" style="color:var(--gold-light);">Find us</div>
+      <h2 class="section-title" style="color:var(--white);">Two convenient locations across Nottinghamshire</h2>
+    </div>
+    <div class="offices-grid">
+      <div class="office-card">
+        <div class="office-name">📍 Ruddington Office</div>
+        <div class="office-detail">
+          <span class="office-detail-icon">🏠</span>
+          <div class="office-detail-text">
+            <strong>Address</strong>
+            11 High Street, Ruddington, Nottinghamshire NG11 6DT
+          </div>
+        </div>
+        <div class="office-detail">
+          <span class="office-detail-icon">📞</span>
+          <div class="office-detail-text">
+            <strong>Phone</strong>
+            <a href="tel:01159214035">0115 921 4035</a>
+          </div>
+        </div>
+        <div class="office-detail">
+          <span class="office-detail-icon">✉️</span>
+          <div class="office-detail-text">
+            <strong>Email</strong>
+            <a href="mailto:mailroom@amgirling.co.uk">mailroom@amgirling.co.uk</a>
+          </div>
+        </div>
+        <div class="office-detail">
+          <span class="office-detail-icon">🕐</span>
+          <div class="office-detail-text">
+            <strong>Hours</strong>
+            Mon–Fri: 9:00am – 5:00pm · Out-of-hours by arrangement
+          </div>
+        </div>
+      </div>
+      <div class="office-card">
+        <div class="office-name">📍 Sutton-in-Ashfield Office</div>
+        <div class="office-detail">
+          <span class="office-detail-icon">🏠</span>
+          <div class="office-detail-text">
+            <strong>Address</strong>
+            Suite 1, Ashfield Hub, Outram Street, Sutton-in-Ashfield, NG17 4FU
+          </div>
+        </div>
+        <div class="office-detail">
+          <span class="office-detail-icon">📞</span>
+          <div class="office-detail-text">
+            <strong>Phone</strong>
+            <a href="tel:01623451240">01623 451240</a>
+          </div>
+        </div>
+        <div class="office-detail">
+          <span class="office-detail-icon">💬</span>
+          <div class="office-detail-text">
+            <strong>WhatsApp</strong>
+            <a href="https://wa.me/447445672859">07445 672859</a>
+          </div>
+        </div>
+        <div class="office-detail">
+          <span class="office-detail-icon">🕐</span>
+          <div class="office-detail-text">
+            <strong>Hours</strong>
+            Mon–Fri: 9:00am – 5:00pm · Out-of-hours by arrangement
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="partners-bar">
+      <div class="partners-label">Software &amp; Professional Memberships</div>
+      <div class="partners-logos">
+        <span class="partner-badge">Sage</span>
+        <span class="partner-badge">Xero</span>
+        <span class="partner-badge">QuickBooks</span>
+        <span class="partner-badge">FreeAgent</span>
+        <span class="partner-badge">ACCA Certified</span>
+        <span class="partner-badge">FSB Member</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="contact-section" id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="section-label">Get in touch</div>
+        <h2>Start with a free, no-obligation consultation</h2>
+        <p>Fill in the form and we'll be in touch within one working day. Whether you're a sole trader, landlord, or growing limited company — we'll map out exactly where we can help.</p>
+        <div class="contact-method">
+          <div class="contact-method-icon">📞</div>
+          <div class="contact-method-text">
+            <strong>Ruddington Office</strong>
+            <a href="tel:01159214035">0115 921 4035</a>
+          </div>
+        </div>
+        <div class="contact-method">
+          <div class="contact-method-icon">📞</div>
+          <div class="contact-method-text">
+            <strong>Sutton-in-Ashfield Office</strong>
+            <a href="tel:01623451240">01623 451240</a>
+          </div>
+        </div>
+        <div class="contact-method">
+          <div class="contact-method-icon">💬</div>
+          <div class="contact-method-text">
+            <strong>WhatsApp</strong>
+            <a href="https://wa.me/447445672859">07445 672859</a>
+          </div>
+        </div>
+        <div class="contact-method">
+          <div class="contact-method-icon">✉️</div>
+          <div class="contact-method-text">
+            <strong>Email</strong>
+            <a href="mailto:mailroom@amgirling.co.uk">mailroom@amgirling.co.uk</a>
+          </div>
+        </div>
+        <div class="next-steps">
+          <h4>What happens next?</h4>
+          <div class="step-item"><span class="step-num">1</span> We review your enquiry — usually within a few hours</div>
+          <div class="step-item"><span class="step-num">2</span> A team member contacts you by your preferred method</div>
+          <div class="step-item"><span class="step-num">3</span> We arrange a free, no-obligation consultation</div>
+          <div class="step-item"><span class="step-num">4</span> We provide a clear quote with no hidden fees</div>
+        </div>
+      </div>
+      <div class="form-card">
+        <h3>Book a free consultation</h3>
+        <p class="form-sub">Free · No commitment · In person, by phone, or by video call</p>
+        <form>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" placeholder="Jane Smith" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" placeholder="jane@example.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" placeholder="07700 000000" required />
+            </div>
+            <div class="form-group">
+              <label for="postcode">Postcode or Town *</label>
+              <input type="text" id="postcode" placeholder="NG11" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="client-type">Type of Client</label>
+              <select id="client-type">
+                <option value="">Please select…</option>
+                <option>Sole Trader / Self-Employed</option>
+                <option>Limited Company</option>
+                <option>Landlord / Property Investor</option>
+                <option>Personal Tax / Individual</option>
+                <option>Partnership</option>
+                <option>Start-Up / New Business</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="service">Service of Interest</label>
+              <select id="service">
+                <option value="">Please select…</option>
+                <option>Self Assessment / Personal Tax</option>
+                <option>Company Accounts</option>
+                <option>VAT Returns &amp; Registration</option>
+                <option>Payroll</option>
+                <option>Company Start-Up</option>
+                <option>Bookkeeping / Management Accounts</option>
+                <option>Tax Planning &amp; Advice</option>
+                <option>Making Tax Digital (MTD)</option>
+                <option>Tax Investigation Insurance</option>
+                <option>Consultancy / Business Advice</option>
+                <option>Multiple Services / Not Sure Yet</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="business">Business Name (if relevant)</label>
+            <input type="text" id="business" placeholder="Acme Ltd" />
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" placeholder="Tell us a bit about what you need…"></textarea>
+          </div>
+          <div class="form-group">
+            <label>Preferred Contact Method</label>
+            <div class="form-radio-group">
+              <label class="form-radio"><input type="radio" name="contact-pref" value="email" /> Email</label>
+              <label class="form-radio"><input type="radio" name="contact-pref" value="phone" /> Phone Call</label>
+              <label class="form-radio"><input type="radio" name="contact-pref" value="either" checked /> Either is fine</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Best Time to Call</label>
+            <div class="form-radio-group">
+              <label class="form-radio"><input type="radio" name="call-time" value="morning" /> Morning (9am–12pm)</label>
+              <label class="form-radio"><input type="radio" name="call-time" value="afternoon" /> Afternoon (12pm–5pm)</label>
+              <label class="form-radio"><input type="radio" name="call-time" value="anytime" checked /> Any time</label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="source">How did you hear about us?</label>
+            <select id="source">
+              <option value="">Please select…</option>
+              <option>Google / Search Engine</option>
+              <option>Word of Mouth / Referral</option>
+              <option>FreeIndex</option>
+              <option>Social Media</option>
+              <option>Already a client</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn btn-gold">Send Enquiry →</button>
+          </div>
+          <p class="form-note">We'll respond within one working day. No commitment, no charge.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo-name">Girlings &amp; Co.</div>
+        <div class="footer-logo-sub">Chartered Certified Accountants</div>
+        <p class="footer-desc">Trusted accountants serving businesses and individuals across Nottinghamshire since 1990. Clear advice, fair fees, no surprises.</p>
+        <span class="footer-acca">ACCA Chartered Certified</span>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#contact">Self Assessment</a></li>
+          <li><a href="#contact">Company Accounts</a></li>
+          <li><a href="#contact">VAT &amp; Returns</a></li>
+          <li><a href="#contact">Payroll</a></li>
+          <li><a href="#contact">Tax Planning</a></li>
+          <li><a href="#contact">Bookkeeping</a></li>
+          <li><a href="#contact">Start-Ups</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#resources">Factsheets</a></li>
+          <li><a href="#helpsheets">Helpsheets</a></li>
+          <li><a href="#mtd">MTD Guide</a></li>
+          <li><a href="#tax-rates">Tax Rates 2026/27</a></li>
+          <li><a href="#news">Latest News</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:01159214035">0115 921 4035</a></li>
+          <li><a href="tel:01623451240">01623 451240</a></li>
+          <li><a href="mailto:mailroom@amgirling.co.uk">mailroom@amgirling.co.uk</a></li>
+          <li><a href="https://wa.me/447445672859">WhatsApp: 07445 672859</a></li>
+          <li><a href="#offices">Find our offices</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-left">© 2026 A M Girling &amp; Co. All rights reserved. Registered in England. ACCA regulated.</div>
+      <div class="footer-bottom-links">
+        <a href="#">Terms &amp; Conditions</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Accessibility</a>
+        <a href="#">Disclaimer</a>
+        <a href="#">Site Map</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- MODAL OVERLAY -->
+<div id="infoModal" style="display:none; position:fixed; inset:0; z-index:9000; background:rgba(13,37,69,0.6); backdrop-filter:blur(4px); padding:24px 16px; overflow-y:auto;" onclick="if(event.target===this)closeInfoModal()">
+  <div style="max-width:720px; margin:40px auto; background:#fff; border-radius:16px; box-shadow:0 24px 80px rgba(0,0,0,0.25); overflow:hidden;">
+    <div id="infoModalHeader" style="background:var(--navy); padding:24px 32px; display:flex; align-items:center; justify-content:space-between;">
+      <h2 id="infoModalTitle" style="font-family:'Playfair Display',serif; font-size:1.3rem; color:#fff; margin:0;"></h2>
+      <button onclick="closeInfoModal()" style="background:rgba(255,255,255,0.12); border:none; color:#fff; width:36px; height:36px; border-radius:50%; font-size:1.1rem; cursor:pointer; display:flex; align-items:center; justify-content:center;">✕</button>
+    </div>
+    <div id="infoModalBody" style="padding:32px; font-size:0.92rem; line-height:1.75; color:#374151;"></div>
+    <div style="padding:20px 32px 28px; border-top:1px solid #e5e7eb; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+      <p style="font-size:0.84rem; color:#6b7280; margin:0;">Questions? Our team is here to help.</p>
+      <a href="#contact" onclick="closeInfoModal()" style="background:var(--gold); color:#fff; padding:10px 22px; border-radius:8px; font-weight:600; font-size:0.88rem; text-decoration:none; box-shadow:0 2px 8px rgba(201,151,58,0.35);">Speak to our team →</a>
+    </div>
+  </div>
+</div>
+
+<style>
+  .factsheet-card { cursor: pointer; }
+  .helpsheet-item { cursor: pointer; }
+  #infoModalBody strong { color: var(--navy); }
+  #infoModalBody p { margin-bottom: 14px; }
+  #infoModalBody p:last-child { margin-bottom: 0; }
+  #infoModalBody a { color: var(--gold); }
+  #infoModalBody ul { padding-left: 20px; margin-bottom: 14px; }
+  #infoModalBody li { margin-bottom: 6px; }
+  #infoModalBody .step { display:flex; gap:12px; margin-bottom:16px; }
+  #infoModalBody .step-num { background:var(--navy); color:#fff; border-radius:50%; width:28px; height:28px; display:flex; align-items:center; justify-content:center; font-size:0.78rem; font-weight:700; flex-shrink:0; margin-top:2px; }
+  #infoModalBody .platform-section { border-left:3px solid var(--gold); padding-left:16px; margin:20px 0; }
+</style>
+
+<script>
+const modalContent = {
+  /* ── FACTSHEETS ── */
+  'fs-capital': {
+    title: '📊 Capital Taxes',
+    body: `<p><strong>Capital Gains Tax (CGT) — 2026/27 Rates</strong></p>
+<p>CGT is charged on profits when you dispose of an asset. For most assets, basic rate taxpayers pay 18% and higher/additional rate taxpayers pay 24%. The annual CGT exemption is £3,000. Losses in the same year can be set against gains.</p>
+<p><strong>Business Asset Disposal Relief (BADR)</strong></p>
+<p>BADR (formerly Entrepreneurs' Relief) reduces CGT when selling a qualifying business or shares. From 6 April 2026 the BADR rate increased to 18%. The lifetime limit remains £1 million. To qualify, you must have owned the business and been an employee or officer for at least two years.</p>
+<p><strong>Investors' Relief</strong></p>
+<p>Investors' Relief applies to shares in unlisted trading companies held for at least three years. The rate also rose to 18% from April 2026, with a lifetime allowance of £1 million (separate from BADR).</p>
+<p><strong>Inheritance Tax (IHT)</strong></p>
+<p>IHT is charged at 40% on the value of an estate above the nil-rate band of £325,000. The residence nil-rate band adds a further £175,000 where a main home passes to direct descendants. For married couples and civil partners, unused allowances can be transferred, potentially sheltering up to £1 million.</p>
+<p><strong>What we can do for you:</strong> We can review the tax implications of any planned disposal, advise on reliefs and timing, and help structure your estate to minimise IHT exposure. Speak to us before you act.</p>`
+  },
+  'fs-corporate': {
+    title: '🏢 Corporate & Business Tax',
+    body: `<p><strong>Corporation Tax Rates 2026/27</strong></p>
+<p>The small profits rate of 19% applies to companies with annual profits of £50,000 or less. The main rate of 25% applies to profits above £250,000. Marginal relief applies between these thresholds, tapering the effective rate. For associated companies, the thresholds are divided by the number of related companies.</p>
+<p><strong>Research &amp; Development (R&amp;D) Relief</strong></p>
+<p>SMEs can claim an enhanced deduction for qualifying R&amp;D expenditure. The merged R&amp;D scheme (from April 2024) applies a single credit rate for most businesses. If your company is working on innovative solutions — even in non-technical industries — it may qualify. We can assess eligibility and maximise your claim.</p>
+<p><strong>Loss Relief</strong></p>
+<p>Trading losses can be carried back one year against profits of the same trade, or carried forward indefinitely. Group relief allows losses to be surrendered between group companies. Terminal losses on cessation of trade can be carried back three years.</p>
+<p><strong>Capital Allowances</strong></p>
+<p>The Annual Investment Allowance (AIA) gives 100% first-year relief on qualifying plant and machinery up to £1 million per year. The full expensing regime (from 2023) provides 100% relief on new main pool assets for incorporated businesses.</p>
+<p><strong>What we can do for you:</strong> We prepare corporation tax returns, identify reliefs you may be missing, and advise on the most tax-efficient way to extract profits from your company.</p>`
+  },
+  'fs-employment-hr': {
+    title: '👥 Employment & HR',
+    body: `<p><strong>Employment Status</strong></p>
+<p>Getting employment status right is critical. Employees have full employment rights including unfair dismissal protection, statutory sick pay, maternity/paternity pay, and pension auto-enrolment. Workers have fewer rights but are entitled to the National Living Wage and holiday pay. The self-employed have the fewest protections but also fewer obligations for the engaging business.</p>
+<p><strong>National Living Wage — 2026/27</strong></p>
+<p>From April 2026 the National Living Wage (for workers aged 21 and over) is £12.21 per hour. Rates vary for younger workers and apprentices. Failure to pay the correct minimum wage carries significant penalties.</p>
+<p><strong>Statutory Leave &amp; Pay</strong></p>
+<p>Employees are entitled to 28 days' annual leave (including bank holidays), statutory sick pay (SSP) of £116.75 per week for up to 28 weeks, and statutory maternity/paternity/shared parental pay. Dismissal for exercising these rights is automatically unfair.</p>
+<p><strong>Auto-Enrolment</strong></p>
+<p>Employers must enrol eligible workers (aged 22–state pension age, earning above £10,000 per year) into a qualifying pension scheme and pay a minimum of 3% employer contributions. Total minimum contributions are 8% (including at least 5% from the employee).</p>
+<p><strong>What we can do for you:</strong> We can advise on employment contracts, assist with payroll compliance, and help you navigate auto-enrolment obligations. Contact us before taking on your first member of staff.</p>`
+  },
+  'fs-employment-tax': {
+    title: '💼 Employment Tax',
+    body: `<p><strong>PAYE</strong></p>
+<p>As an employer you must register for PAYE and operate it in real time (RTI), submitting a Full Payment Submission (FPS) on or before each pay day. Employer Class 1 NICs are due at 15% on earnings above £5,000 per year. Employee NI is 8% between £12,570 and £50,270, and 2% above.</p>
+<p><strong>Benefits in Kind &amp; P11Ds</strong></p>
+<p>Taxable benefits provided to employees — such as private medical insurance, company cars, loans, or accommodation — must be reported annually on form P11D by 6 July following the tax year. Class 1A NICs of 13.8% are payable by the employer on the value of most benefits.</p>
+<p><strong>Company Cars</strong></p>
+<p>Company car tax is based on the car's list price multiplied by the appropriate percentage, determined by CO₂ emissions. Electric vehicles attract the lowest rates (currently 2% for 2026/27). Fuel benefit carries a separate charge and is rarely tax-efficient.</p>
+<p><strong>Salary Sacrifice</strong></p>
+<p>Salary sacrifice schemes allow employees to give up part of their salary in exchange for non-cash benefits. The most tax-efficient schemes are electric vehicles, pensions, and cycle-to-work. Both employer and employee save NI contributions on the sacrificed amount.</p>
+<p><strong>Expenses</strong></p>
+<p>Employers can reimburse employees for genuine business expenses without a tax charge, provided the expense is wholly, exclusively and necessarily incurred in performing the duties of employment.</p>
+<p><strong>What we can do for you:</strong> We run payroll, prepare P11Ds, advise on salary sacrifice schemes, and review your benefits arrangements to minimise your employer NI burden.</p>`
+  },
+  'fs-general-business': {
+    title: '📈 General Business',
+    body: `<p><strong>Business Planning</strong></p>
+<p>A good business plan sets clear financial targets, identifies risks, and provides a roadmap for growth. Lenders and investors will expect projected profit and loss accounts, cashflow forecasts and a balance sheet. We can prepare these alongside you and make sure the assumptions are realistic.</p>
+<p><strong>Cashflow Management</strong></p>
+<p>Profit and cash are not the same thing. Many profitable businesses fail because they run out of cash. Key measures include: invoicing promptly, setting clear payment terms (and enforcing them), monitoring debtor days, negotiating longer creditor terms, and maintaining a cash reserve. A rolling 13-week cashflow forecast is one of the most valuable tools any business can have.</p>
+<p><strong>Pricing Strategy</strong></p>
+<p>Your pricing must cover your costs, fund growth, and reflect the value you deliver. Many small businesses underprice. Review your pricing at least annually — particularly after changes in input costs, wages or overheads.</p>
+<p><strong>Key Performance Indicators (KPIs)</strong></p>
+<p>Good management accounts set out not just profit, but the drivers behind it: gross margin, overhead ratio, debtor days, creditor days, and stock turnover. Monitoring these monthly allows problems to be identified and corrected early.</p>
+<p><strong>What we can do for you:</strong> We prepare management accounts, cashflow forecasts and business plans. We also act as a sounding board for major decisions. Talk to us about a regular management accounts service.</p>`
+  },
+  'fs-ict': {
+    title: '🖥️ ICT & Digital / MTD',
+    body: `<p><strong>Making Tax Digital (MTD)</strong></p>
+<p>MTD for Income Tax is now live for sole traders and landlords with gross income above £50,000 from 6 April 2026. MTD for VAT has been mandatory since April 2022. MTD requires digital record-keeping and submission through HMRC-approved software — HMRC does not provide a free portal for most taxpayers.</p>
+<p><strong>Choosing Software</strong></p>
+<p>We work with and support the following platforms: <strong>QuickBooks Online</strong> (strong invoicing and bank feeds), <strong>Sage Accounting</strong> (widely used, good for VAT and payroll), <strong>Xero</strong> (excellent third-party integrations and reporting), and <strong>FreeAgent</strong> (free for NatWest, RBS and Mettle business banking customers).</p>
+<p><strong>Bank Feeds</strong></p>
+<p>All major MTD-compliant platforms support bank feeds via Open Banking, automatically importing your transactions. This significantly reduces manual data entry and helps keep records current. We strongly recommend connecting your bank feed as soon as possible.</p>
+<p><strong>Receipt Capture</strong></p>
+<p>All platforms support receipt capture via mobile app. Taking a photo of each receipt as you go creates a digital audit trail that satisfies HMRC's record-keeping requirements under MTD.</p>
+<p><strong>GDPR &amp; Data Security</strong></p>
+<p>Ensure you use strong passwords, enable multi-factor authentication, and review which team members have access to your financial data. Under GDPR, you are responsible for the personal data you hold about employees and customers.</p>
+<p><strong>What we can do for you:</strong> We can recommend the right software for your business, help you get set up, train you on the key features, and take over any tasks you'd prefer us to handle. See our Software Training helpsheet for step-by-step guides.</p>`
+  },
+  'fs-pensions': {
+    title: '🏦 Pensions',
+    body: `<p><strong>Annual Allowance</strong></p>
+<p>The annual allowance — the maximum you can contribute to pensions tax-efficiently — is £60,000 for 2026/27. Contributions above this limit are subject to a tax charge. Unused allowance from the previous three tax years can be carried forward, potentially allowing much larger contributions in a single year.</p>
+<p><strong>Tax Relief on Contributions</strong></p>
+<p>Personal pension contributions receive tax relief at your marginal rate. Basic rate taxpayers get 20% relief automatically. Higher and additional rate taxpayers can claim the extra relief via Self Assessment. Employer contributions are deductible for corporation tax and are free of employer NI.</p>
+<p><strong>Auto-Enrolment</strong></p>
+<p>Employers must enrol eligible workers aged 22 to state pension age earning above £10,000 per year into a qualifying pension scheme. Minimum total contributions are 8%, with at least 3% from the employer. Workers can opt out, but must be re-enrolled every three years.</p>
+<p><strong>Pension and Salary Sacrifice</strong></p>
+<p>Operating pension contributions through a salary sacrifice arrangement allows both employer and employee to save National Insurance on the amount sacrificed. This can increase effective pension contributions at no additional cost to the business.</p>
+<p><strong>Lifetime Allowance</strong></p>
+<p>The lifetime allowance charge was abolished from April 2024. There is now no limit on the total pension pot you can build up, though a lump sum allowance of £268,275 applies to the tax-free cash you can take at retirement.</p>
+<p><strong>What we can do for you:</strong> We can advise on pension contribution strategy, ensure your auto-enrolment obligations are met, and help you use pension contributions as a tax-efficient profit extraction tool.</p>`
+  },
+  'fs-personal-tax': {
+    title: '🧾 Personal Tax',
+    body: `<p><strong>Income Tax 2026/27</strong></p>
+<p>The personal allowance remains £12,570. Income between £12,571 and £50,270 is taxed at 20% (basic rate). Income between £50,271 and £125,140 is taxed at 40% (higher rate). Income above £125,140 is taxed at 45% (additional rate). The personal allowance tapers by £1 for every £2 of income above £100,000, disappearing entirely at £125,140.</p>
+<p><strong>Self Assessment</strong></p>
+<p>You must file a Self Assessment return if you are self-employed, a company director, a landlord, have income over £100,000, or have untaxed income above £2,500. The online deadline is 31 January following the end of the tax year. Filing early is strongly recommended.</p>
+<p><strong>Making Tax Digital from April 2026</strong></p>
+<p>If your gross income from self-employment or property exceeds £50,000, the annual Self Assessment return is replaced by quarterly digital updates via MTD-compatible software, plus a year-end declaration. This is mandatory from 6 April 2026 for those above the threshold.</p>
+<p><strong>Dividend Income</strong></p>
+<p>The first £500 of dividend income is covered by the dividend allowance. Above this, dividends are taxed at 10.75% (basic rate), 35.75% (higher rate), or 39.35% (additional rate) in 2026/27. Both the basic and higher rates rose from April 2026.</p>
+<p><strong>Tax Planning Opportunities</strong></p>
+<p>Key personal tax planning areas include: maximising ISA contributions (£20,000 per year), pension contributions, using the CGT annual exemption, transferring assets between spouses, and timing income and disposal of assets to optimise rates across years.</p>
+<p><strong>What we can do for you:</strong> We prepare Self Assessment returns, advise on reducing your tax bill, and plan proactively for future years.</p>`
+  },
+  'fs-specialist': {
+    title: '🔬 Specialist Areas',
+    body: `<p><strong>Property Rental Income</strong></p>
+<p>Rental income is taxed as part of your total income. Allowable deductions include mortgage interest (restricted to basic rate tax relief for residential landlords), letting agent fees, repairs and maintenance, insurance, and certain professional fees. Capital improvements are not deductible but may reduce CGT on eventual sale.</p>
+<p><strong>Making Tax Digital for Landlords</strong></p>
+<p>Landlords with gross rental income above £50,000 must use MTD for Income Tax from 6 April 2026. This requires digital record-keeping and quarterly submissions via compatible software. We recommend Hammock for landlords — see our Hammock helpsheet for a step-by-step setup guide.</p>
+<p><strong>Furnished Holiday Lettings</strong></p>
+<p>The Furnished Holiday Letting (FHL) tax regime was abolished from 6 April 2025. FHL properties are now treated as ordinary property income, meaning loss of access to capital allowances, BADR, and pension contribution qualifying income from FHL profits. Contact us to review your position.</p>
+<p><strong>Stamp Duty Land Tax (SDLT)</strong></p>
+<p>A 3% surcharge applies on purchases of additional residential properties. First-time buyers benefit from relief up to £500,000. SDLT planning — including the use of multiple dwellings relief — can produce significant savings on the right transactions.</p>
+<p><strong>Trusts</strong></p>
+<p>Trusts can be used for estate planning, protecting assets, and providing for dependants. The tax treatment of trusts is complex — different trust types carry different income tax, CGT and IHT treatments. Trust registration with HMRC is now required in most cases.</p>
+<p><strong>What we can do for you:</strong> We advise landlords and property investors on all aspects of property taxation, SDLT planning, and trust arrangements.</p>`
+  },
+  'fs-startup': {
+    title: '🚀 Starting in Business',
+    body: `<p><strong>Choosing Your Business Structure</strong></p>
+<p>The main options are: sole trader (simplest, all profit taxed as personal income), partnership (two or more people sharing profits), and private limited company (Ltd). A limited company pays corporation tax at 19–25%, and profits are extracted as salary and/or dividends. The right structure depends on your expected profit level, risk appetite, and future plans.</p>
+<p><strong>Registering as Self-Employed</strong></p>
+<p>You must register with HMRC by 5 October following the end of your first trading year. You'll pay Class 2 and Class 4 NICs and file an annual Self Assessment return (or quarterly MTD updates if applicable). Late registration carries penalties.</p>
+<p><strong>Incorporating a Limited Company</strong></p>
+<p>Companies are registered at Companies House (usually within 24 hours online). You'll need a company name, registered address, at least one director, and share structure. The company must register for corporation tax within three months of starting to trade.</p>
+<p><strong>VAT Registration</strong></p>
+<p>You must register for VAT when your taxable turnover exceeds £90,000 in a rolling 12-month period. Voluntary registration is possible below this threshold and can be beneficial if your customers are VAT-registered businesses. The Flat Rate Scheme may simplify VAT for smaller businesses.</p>
+<p><strong>PAYE &amp; Payroll</strong></p>
+<p>If you employ staff (or pay yourself a salary through a company), you must register as an employer and operate PAYE in real time. This includes deducting income tax and employee NICs and paying employer NICs on top.</p>
+<p><strong>What we can do for you:</strong> We guide you through the entire start-up process — choosing the right structure, registering with HMRC and Companies House, setting up your software, and giving you a clear picture of your tax obligations from day one.</p>`
+  },
+  'fs-vat': {
+    title: '🏷️ VAT',
+    body: `<p><strong>Registration Threshold</strong></p>
+<p>You must register for VAT when your taxable turnover exceeds £90,000 in any rolling 12-month period, or if you expect it to do so in the next 30 days alone. You can also register voluntarily below the threshold — useful if your customers are VAT-registered and can reclaim the VAT you charge.</p>
+<p><strong>Standard Rate VAT</strong></p>
+<p>The standard rate of VAT is 20%. The reduced rate (5%) applies to certain goods and services including domestic energy. Zero-rated supplies (0%) include most food, books, children's clothes, and public transport. Exempt supplies — such as financial services, insurance, and education — fall outside the VAT system entirely.</p>
+<p><strong>VAT Schemes</strong></p>
+<p>The <strong>Flat Rate Scheme</strong> allows smaller businesses (turnover under £150,000) to pay a fixed percentage of gross turnover. The <strong>Cash Accounting Scheme</strong> means you only account for VAT when payment is received — helpful for cashflow. The <strong>Annual Accounting Scheme</strong> allows one annual return with nine monthly payments on account.</p>
+<p><strong>Making Tax Digital for VAT</strong></p>
+<p>MTD for VAT has been mandatory for all VAT-registered businesses since April 2022. You must keep digital VAT records and submit returns using compatible software. Penalties apply for non-compliance.</p>
+<p><strong>Common VAT Mistakes</strong></p>
+<p>Errors include: failing to register on time, applying the wrong rate, failing to account for VAT on imports or reverse charge transactions, and mixing exempt and taxable supplies without partial exemption calculations.</p>
+<p><strong>What we can do for you:</strong> We handle VAT registration, scheme selection, return preparation and MTD-compliant submission — and advise on how to minimise your VAT liability legally.</p>`
+  },
+
+  /* ── HELPSHEETS ── */
+  'hs-software-training': {
+    title: '📱 Accounting Software Training for MTD',
+    body: `<p>Step-by-step video guides for the main MTD-compatible platforms. Click any link to open the tutorial in a new tab.</p>
+<div class="platform-section">
+  <p><strong>📘 QuickBooks Online</strong></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=How+to+Invoice+a+customer+in+QuickBooks" target="_blank">How to create a sales invoice →</a></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=How+to+capture+and+manage+receipts+in+QuickBooks+Online" target="_blank">How to capture and manage receipts →</a></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=QuickBooks+Online+Adding+Supplier+Purchase+Invoices" target="_blank">Adding supplier purchase invoices →</a> <em>(if you don't use receipt capture, you can create invoices manually — attach a copy of the invoice)</em></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=QuickBooks+App+Best+Accounting+App+QuickBooks+UK" target="_blank">QuickBooks mobile app →</a></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=How+to+Connect+Bank+Feeds+in+QuickBooks+Online" target="_blank">Setting up a bank feed →</a> <em>(bank transactions are found within Transactions in the left-hand column)</em></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=How+to+Use+Bank+Feeds+in+QuickBooks+Online" target="_blank">Using bank feeds →</a> <em>(enter purchase and sales invoices first so you can match bank payments against them)</em></p>
+</div>
+<div class="platform-section">
+  <p><strong>📗 Sage Accounting</strong></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=Sage+Accounting+UK+Sales+Invoices" target="_blank">Create a sales invoice →</a></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=Sage+Accounting+UK+Purchase+Automation" target="_blank">Purchase automation (receipt capture) →</a> <em>(can also use the Sage mobile app)</em></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=Sage+Accounting+UK+Create+a+Purchase+Invoice" target="_blank">Create a purchase invoice →</a></p>
+  <p>• Mobile app: search "Sage Accounting" on the App Store or Google Play</p>
+  <p>• <a href="https://www.youtube.com/results?search_query=Sage+Accounting+UK+Set+up+a+Bank+Feed" target="_blank">Set up a bank feed →</a> <em>(click "Create new" to connect your bank directly)</em></p>
+</div>
+<div class="platform-section">
+  <p><strong>📙 Xero</strong></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=How+to+create+an+invoice+for+existing+customer+in+Xero" target="_blank">Create a sales invoice →</a></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=Snap+receipts+Xero+Me" target="_blank">Snap receipts with Xero Me →</a></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=How+to+Enter+Purchase+Invoices+in+Xero" target="_blank">Enter purchase invoices →</a></p>
+  <p>• <a href="https://www.xero.com/uk/features-and-tools/accounting-software/xero-accounting-app/" target="_blank">Xero mobile app →</a></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=How+to+connect+bank+account+bank+feeds+in+Xero" target="_blank">Connect your bank feed →</a></p>
+</div>
+<div class="platform-section">
+  <p><strong>📕 FreeAgent</strong> <em>(free for NatWest, RBS &amp; Mettle customers)</em></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=How+to+create+an+invoice+in+FreeAgent" target="_blank">Create a sales invoice →</a></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=Smart+Capture+FreeAgent+receipts" target="_blank">Smart Capture for receipts →</a></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=How+to+Create+FreeAgent+Purchase+Invoices" target="_blank">Create purchase invoices →</a></p>
+  <p>• <a href="https://www.freeagent.com/features/mobile-app/" target="_blank">FreeAgent mobile app →</a></p>
+  <p>• <a href="https://www.youtube.com/results?search_query=How+to+Connect+a+Bank+Feed+in+FreeAgent" target="_blank">Connect a bank feed →</a></p>
+</div>
+<p>⚠️ <strong>Important notes for all platforms:</strong> Do not apply VAT on sales or purchases if you are not VAT registered. CIS (Construction Industry Scheme) clients will need to set up contractors to apply CIS on their invoices — please contact us for help with this.</p>`
+  },
+  'hs-mtd-setup': {
+    title: '🔗 How to Connect Your HMRC Account for MTD',
+    body: `<p>To enable us to act for you under Making Tax Digital (MTD) for Income Tax, your HMRC account must be set up correctly and you need to authorise us as your agent. Not all steps may be needed if already completed.</p>
+<div class="step"><div class="step-num">1</div><div><strong>Create or access your Government Gateway account</strong><br>Go to the HMRC sign-in page and sign in with your Government Gateway User ID and password. If you don't have an account, select "Create sign in details" and follow the instructions.</div></div>
+<div class="step"><div class="step-num">2</div><div><strong>Set up your HMRC Business Tax Account</strong><br>Ensure you have access to your Business Tax Account. Your Self Assessment record should be linked to your account. Check that your personal details — name, address, NI number, and UTR — are correct.</div></div>
+<div class="step"><div class="step-num">3</div><div><strong>Confirm you are eligible for MTD for Income Tax</strong><br>MTD for Income Tax applies to sole traders and landlords meeting HMRC's income thresholds. If you are unsure whether MTD applies to you, please contact us before proceeding.</div></div>
+<div class="step"><div class="step-num">4</div><div><strong>Authorise us as your agent (if not already done)</strong><br>If we are not already your Self Assessment agent, we will send you an HMRC authorisation request. You will receive a link from HMRC — sign in with your Government Gateway credentials, review the request, and click Approve. HMRC calls this the "digital handshake". Never share your Government Gateway login with anyone.</div></div>
+<div class="step"><div class="step-num">5</div><div><strong>Allow us to sign you up for MTD for Income Tax</strong><br>Once authorised, we will connect your Self Assessment authorisation to our HMRC Agent Services Account and complete the MTD sign-up on your behalf. HMRC will confirm when your registration is successful.</div></div>
+<div class="step"><div class="step-num">6</div><div><strong>Choose compatible MTD software</strong><br>HMRC does not provide MTD software. You will need compatible software to keep digital records and submit quarterly updates. We will advise on what we recommend and help you get set up.</div></div>
+<p>If you have any questions at any stage, please contact us — we will guide you through the process.</p>`
+  },
+  'hs-hammock': {
+    title: '🏠 Using Hammock for Landlord Digital Records',
+    body: `<p>Hammock is a property management and accounting platform designed specifically for landlords. It automates rent tracking, expense categorisation, and bank reconciliation — and is fully MTD-compatible. Basic workflow: <strong>Add properties → Add tenancies → Connect banks/track payments.</strong> Hammock then auto-monitors, reconciles, and notifies.</p>
+<div class="step"><div class="step-num">1</div><div><strong>Sign up</strong><br>Go to <a href="https://secure.usehammock.com/register/landlord" target="_blank">secure.usehammock.com/register/landlord</a> for a free trial. Use the web version (PC or tablet) or download the mobile app (iOS/Android).</div></div>
+<div class="step"><div class="step-num">2</div><div><strong>Add your properties</strong><br>Go to the Properties section and enter the address details. Hammock often pulls property images automatically. Set up ownership structure as required — it supports single ownership, joint, portfolios, companies, and more.</div></div>
+<div class="step"><div class="step-num">3</div><div><strong>Add tenancies</strong><br>For each property, add tenancy details including tenant information, rent amount, and start/end dates. Hammock supports both direct rent collection and letting agent arrangements. For HMOs or rent increases, there are specific editing tools available.</div></div>
+<div class="step"><div class="step-num">4</div><div><strong>Connect bank feeds (key feature)</strong><br>Link your UK bank or credit card accounts via Open Banking — a secure, read-only connection. Hammock supports over 50 banks, or you can upload CSV transactions manually. Hammock will auto-detect recurring rents, categorise income and expenses to SA105 tax categories, and reconcile in real time.</div></div>
+<div class="step"><div class="step-num">5</div><div><strong>Track &amp; reconcile</strong><br>Use the transactions screen to filter, search, bulk-categorise, split transactions (such as agent fees), and attach receipt photos. You will receive instant notifications for payments received, late or missing rent, and arrears. You can also upload compliance documents — gas certificates, insurance, EPCs — with expiry reminders.</div></div>
+<p><strong>How we use Hammock alongside you:</strong> Once your properties and bank feed are set up, we can access everything we need to handle your MTD quarterly filings, prepare your tax return, and advise on your property tax position.</p>`
+  },
+  'hs-self-assessment': {
+    title: '📋 Completing Your Self Assessment Return',
+    body: `<p><strong>Who needs to file?</strong></p>
+<p>You must complete a Self Assessment return if you are self-employed, a company director, a landlord, have income over £100,000, have untaxed income above £2,500, or have received a notice from HMRC to file. If you are unsure, contact us and we will check.</p>
+<p><strong>Key deadlines</strong></p>
+<ul>
+  <li><strong>31 October</strong> — paper return deadline</li>
+  <li><strong>31 January</strong> — online return deadline and payment of any tax due (plus the second payment on account)</li>
+  <li><strong>31 July</strong> — first payment on account for the following year (if applicable)</li>
+</ul>
+<p>Late filing penalties start at £100 even if no tax is owed.</p>
+<p><strong>What to include</strong></p>
+<p>Your return must include all sources of income for the tax year: employment income, self-employment profits, rental income, savings interest, dividends, capital gains, and any foreign income. You must also include details of Gift Aid donations and pension contributions to ensure correct relief is given.</p>
+<p><strong>Payments on account</strong></p>
+<p>If your Self Assessment tax bill exceeds £1,000, HMRC will ask you to make two payments on account — each equal to half your prior year bill — due on 31 January and 31 July. These are advance payments towards the following year's tax bill, not additional tax.</p>
+<p><strong>Making Tax Digital</strong></p>
+<p>From April 2026, if you are a sole trader or landlord with gross income above £50,000, you must submit quarterly updates via MTD software instead of a single annual return. We can manage this process for you entirely.</p>
+<p><strong>What we can do for you:</strong> We prepare your return, check for allowances and reliefs you may have missed, ensure you pay the right amount on time, and plan proactively to reduce future bills.</p>`
+  },
+  'hs-sole-trader-ltd': {
+    title: '🤝 Sole Trader vs Limited Company',
+    body: `<p>Choosing the right business structure is one of the most important decisions you will make. Here is a plain-English comparison for 2026/27.</p>
+<p><strong>Sole Trader</strong></p>
+<p>All profits are taxed as your personal income at 20%, 40% or 45%, plus Class 4 NICs (9% up to £50,270, 2% above). Setup is simple and admin is minimal. You are personally liable for any business debts. If your profits are modest or you are just starting out, sole trader status is often simplest.</p>
+<p><strong>Limited Company</strong></p>
+<p>The company pays corporation tax on profits at 19–25%. You extract income as a salary (up to the NI threshold to minimise NI) plus dividends, which are taxed at lower rates than income. You also benefit from limited liability — your personal assets are protected if the business fails. The trade-off is more administration: annual accounts, a corporation tax return, and confirmation statements at Companies House.</p>
+<p><strong>When does incorporation save tax?</strong></p>
+<p>As a rough guide, a limited company structure typically starts to show meaningful tax savings once profits exceed around £30,000–£35,000 per year, though this depends on your circumstances. At higher profit levels the savings can be significant — particularly if you are a higher rate taxpayer.</p>
+<p><strong>Other considerations</strong></p>
+<p>A limited company can be more credible to larger clients and lenders. It may also offer more flexibility for bringing in co-owners or investors, and makes succession planning easier.</p>
+<p><strong>What we can do for you:</strong> We can model the tax difference between structures based on your actual figures, and handle the incorporation process if you decide to go limited.</p>`
+  },
+  'hs-dividend-salary': {
+    title: '💷 Dividend vs Salary: What\'s Most Tax-Efficient?',
+    body: `<p>If you run a limited company, how you pay yourself has a significant impact on your overall tax bill. Here is how to think about it for 2026/27.</p>
+<p><strong>The optimal salary</strong></p>
+<p>Most director-shareholders take a salary up to the NI primary threshold (£12,570) or the NI secondary threshold (£5,000). A salary of £12,570 costs no employee NI and, provided the employer NI Employment Allowance is available, no employer NI either. It also counts as a qualifying year for the state pension.</p>
+<p><strong>Dividends above the salary</strong></p>
+<p>Profits above the salary are extracted as dividends. The first £500 of dividends is covered by the dividend allowance (tax-free). Above that, dividends are taxed at 10.75% (basic rate), 35.75% (higher rate), or 39.35% (additional rate) in 2026/27.</p>
+<p><strong>Comparison example (basic rate taxpayer)</strong></p>
+<ul>
+  <li><strong>Additional salary:</strong> subject to 20% income tax + 8% employee NI + 15% employer NI ≈ effective rate of ~43%</li>
+  <li><strong>Additional dividend:</strong> subject to 10.75% dividend tax + corporation tax already paid on the profit ≈ combined effective rate of ~26–28%</li>
+</ul>
+<p>The dividend route is typically more efficient for basic rate taxpayers. The advantage narrows (but doesn't disappear) at higher rates.</p>
+<p><strong>Important caveats</strong></p>
+<p>Dividends can only be paid from post-tax profits — you cannot pay a dividend if the company has no distributable reserves. If you are the sole or majority shareholder, dividend payments must be correctly documented with board minutes and dividend vouchers.</p>
+<p><strong>What we can do for you:</strong> We can calculate the optimal salary/dividend mix for your specific circumstances and ensure the paperwork is done correctly.</p>`
+  },
+  'hs-vat': {
+    title: '🧮 VAT Registration: When and How',
+    body: `<p><strong>The registration threshold</strong></p>
+<p>You must register for VAT when your taxable turnover exceeds £90,000 in any rolling 12-month period, or if you expect it to breach this in the next 30 days alone. You must notify HMRC within 30 days of becoming liable. Failure to register on time leads to a backdated VAT liability plus penalties.</p>
+<p><strong>Voluntary registration</strong></p>
+<p>You can register voluntarily below the threshold. This makes sense if your customers are VAT-registered businesses (who can reclaim the VAT you charge), or if you have significant VAT-able input costs you want to recover. It also gives your business a more established appearance.</p>
+<p><strong>How to register</strong></p>
+<p>Registration is done online through your Government Gateway account. You will need your business turnover, the date you became liable, and your bank details. You will receive your VAT number within a few working days in most cases.</p>
+<p><strong>Making Tax Digital for VAT</strong></p>
+<p>All VAT-registered businesses must keep digital VAT records and submit returns using MTD-compatible software since April 2022. Penalties apply for non-compliance. We can handle this for you entirely.</p>
+<p><strong>VAT schemes to consider</strong></p>
+<ul>
+  <li><strong>Flat Rate Scheme:</strong> Pay a fixed % of gross turnover — simpler and sometimes more profitable for businesses with low input VAT</li>
+  <li><strong>Cash Accounting Scheme:</strong> Account for VAT when payment is received rather than invoiced — better for cashflow</li>
+  <li><strong>Annual Accounting Scheme:</strong> One return per year with nine monthly payments on account — reduces admin</li>
+</ul>
+<p><strong>What we can do for you:</strong> We handle VAT registration, advise on the right scheme, prepare and submit your returns, and keep you MTD-compliant.</p>`
+  },
+  'hs-badr': {
+    title: '📦 Selling Your Business: CGT and BADR',
+    body: `<p><strong>Capital Gains Tax on business disposals</strong></p>
+<p>When you sell a business or its assets, you may be subject to Capital Gains Tax (CGT) on the gain — the difference between the sale proceeds and the original cost (plus any improvement expenditure). The CGT rate for 2026/27 is 18% (basic rate) or 24% (higher/additional rate). The annual CGT exemption is £3,000.</p>
+<p><strong>Business Asset Disposal Relief (BADR)</strong></p>
+<p>BADR reduces the CGT rate on qualifying disposals to 18% (this rate rose from 10% in 2024 and from 14% in 2025/26). The lifetime limit is £1 million of qualifying gains. To qualify for BADR you must have:</p>
+<ul>
+  <li>Owned the business or shares for at least two years immediately before disposal</li>
+  <li>Been an employee or officer of the company for at least two years</li>
+  <li>Held at least 5% of the ordinary share capital and voting rights (for company disposals)</li>
+</ul>
+<p><strong>Planning considerations</strong></p>
+<p>The timing of a sale can significantly affect your tax position — in particular, whether the gain falls in a year where you have used your CGT exemption elsewhere. Instalment sales, earn-outs, and deferred consideration all have specific CGT treatment that should be planned carefully.</p>
+<p><strong>Investors' Relief</strong></p>
+<p>Investors' Relief offers the same 18% rate as BADR for qualifying investors in unlisted trading companies, with a separate £1 million lifetime limit. This can be particularly valuable for external investors who don't meet the BADR employee test.</p>
+<p><strong>What we can do for you:</strong> We can review whether your disposal will qualify for BADR, calculate the tax position, and advise on the timing and structure of the sale to minimise your CGT exposure.</p>`
+  },
+  'hs-startup': {
+    title: '👶 Starting a New Business: Your First Year Checklist',
+    body: `<p>A practical checklist covering the key steps to take in your first year of trading.</p>
+<p><strong>Before you start trading</strong></p>
+<ul>
+  <li>✅ Choose your business structure (sole trader, partnership, or limited company)</li>
+  <li>✅ Register with HMRC as self-employed, or incorporate your company at Companies House</li>
+  <li>✅ Open a dedicated business bank account</li>
+  <li>✅ Choose your accounting software and set it up before your first transaction</li>
+  <li>✅ Check whether you need to register for VAT from the outset (or plan for the £90,000 threshold)</li>
+  <li>✅ Get appropriate business insurance</li>
+</ul>
+<p><strong>In your first weeks</strong></p>
+<ul>
+  <li>✅ Register for Self Assessment (if sole trader or director)</li>
+  <li>✅ Register as an employer with HMRC if you will have staff or pay yourself a salary</li>
+  <li>✅ Set up auto-enrolment if you employ eligible workers</li>
+  <li>✅ Connect your bank feed to your accounting software</li>
+  <li>✅ Issue your first sales invoices and keep copies of all purchase receipts</li>
+</ul>
+<p><strong>Ongoing — monthly</strong></p>
+<ul>
+  <li>✅ Reconcile your bank account in your accounting software</li>
+  <li>✅ Chase any outstanding invoices promptly</li>
+  <li>✅ Review your profit and loss against expectations</li>
+  <li>✅ Set aside money for your tax bill (typically 25–30% of profits as a starting guide)</li>
+</ul>
+<p><strong>Annually</strong></p>
+<ul>
+  <li>✅ File your Self Assessment or company accounts by the relevant deadline</li>
+  <li>✅ Review your business structure and whether a different structure would be more tax-efficient</li>
+  <li>✅ Review your pricing, costs, and growth plans with your accountant</li>
+</ul>
+<p><strong>What we can do for you:</strong> We can guide you through every step of this checklist — and be on hand throughout your first year to answer questions as they come up. Many clients tell us this ongoing support is what makes the biggest difference.</p>`
+  }
+};
+
+function openModal(id) {
+  const data = modalContent[id];
+  if (!data) return;
+  document.getElementById('infoModalTitle').textContent = data.title;
+  document.getElementById('infoModalBody').innerHTML = data.body;
+  document.getElementById('infoModal').style.display = 'block'
