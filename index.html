@@ -397,8 +397,9 @@
     }
 
     /* ─── CONTACT FORM ─── */
-    .contact-section { background: var(--off-white); }
-    .contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 60px; align-items: start; }
+    .contact-section { background: var(--off-white); position: relative; z-index: 2; }
+    .contact-section .section-inner { position: relative; z-index: 2; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 60px; align-items: start; position: relative; z-index: 2; }
     .contact-info { }
     .contact-info h2 { font-family: 'Playfair Display', serif; font-size: 1.9rem; color: var(--navy); margin-bottom: 16px; }
     .contact-info p { font-size: 0.93rem; color: var(--slate); line-height: 1.7; margin-bottom: 32px; }
@@ -418,6 +419,9 @@
       border-radius: var(--radius-lg);
       box-shadow: var(--shadow-lg);
       padding: 40px;
+      position: relative;
+      z-index: 3;
+      pointer-events: auto;
     }
     .form-card h3 { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--navy); margin-bottom: 6px; }
     .form-card .form-sub { font-size: 0.85rem; color: var(--slate-light); margin-bottom: 28px; }
@@ -438,6 +442,7 @@
       transition: border-color 0.2s, box-shadow 0.2s;
       outline: none;
       appearance: none;
+      pointer-events: auto;
     }
     .form-group input:focus,
     .form-group select:focus,
@@ -448,10 +453,95 @@
     .form-group textarea { resize: vertical; min-height: 90px; }
     .form-radio-group { display: flex; gap: 16px; flex-wrap: wrap; }
     .form-radio { display: flex; align-items: center; gap: 7px; cursor: pointer; font-size: 0.87rem; color: var(--slate); }
-    .form-radio input { width: auto; }
+    .form-radio input[type="radio"] {
+      width: auto;
+      padding: 0;
+      border: 0;
+      appearance: auto;
+      accent-color: var(--gold);
+      cursor: pointer;
+      pointer-events: auto;
+      flex-shrink: 0;
+    }
     .form-submit { margin-top: 8px; }
     .form-submit .btn-gold { width: 100%; justify-content: center; padding: 14px 24px; font-size: 0.95rem; }
     .form-note { font-size: 0.76rem; color: var(--slate-light); margin-top: 10px; text-align: center; }
+
+    /* ─── FREE TOOLS ─── */
+    .tools-section { background: var(--off-white); padding: 80px 24px; }
+    .tools-section .section-inner { max-width: 1200px; margin: 0 auto; }
+    .tool-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      padding: 30px 28px;
+      display: flex;
+      flex-direction: column;
+    }
+    .tool-wide { margin-bottom: 28px; }
+    .tools-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: start; }
+    .tool-head { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 20px; }
+    .tool-icon { font-size: 1.5rem; width: 46px; height: 46px; background: var(--gold-pale); border: 1px solid #edd8a0; border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .tool-head h3 { font-family: 'Playfair Display', serif; font-size: 1.15rem; color: var(--navy); margin-bottom: 4px; }
+    .tool-head p { font-size: 0.85rem; color: var(--slate); line-height: 1.55; }
+    .tool-note { font-size: 0.74rem; color: var(--slate-light); line-height: 1.55; margin: 14px 0; }
+    .tool-cta { justify-content: center; }
+    .tool-card .btn { margin-top: auto; }
+    .tool-msg { margin-top: 12px; font-size: 0.85rem; padding: 10px 14px; border-radius: 8px; }
+    .tool-msg.ok { background: var(--green-light); color: var(--green); border: 1px solid #bfe3d0; }
+    .tool-msg.err { background: var(--amber-light); color: var(--amber); border: 1px solid #f3d7b3; }
+
+    /* Comparator */
+    .comp-input label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--navy); margin-bottom: 10px; }
+    .comp-input-row { display: flex; gap: 20px; align-items: center; }
+    .comp-input-row input[type="range"] { flex: 1; accent-color: var(--gold); height: 6px; }
+    .comp-amount { display: flex; align-items: center; font-weight: 700; color: var(--navy); font-size: 1rem; background: var(--off-white); border: 1.5px solid var(--border); border-radius: 8px; padding: 8px 12px; }
+    .comp-amount input { width: 92px; border: none; background: transparent; font-family: 'Inter', sans-serif; font-size: 1rem; font-weight: 700; color: var(--navy); outline: none; }
+    .comp-results { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; }
+    .comp-col { background: var(--off-white); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+    .comp-col-title { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--slate-light); margin-bottom: 8px; }
+    .comp-takehome { font-family: 'Playfair Display', serif; font-size: 1.9rem; font-weight: 700; color: var(--navy); }
+    .comp-takehome::after { content: " take-home"; font-family: 'Inter', sans-serif; font-size: 0.75rem; font-weight: 500; color: var(--slate-light); }
+    .comp-bar-track { height: 10px; background: var(--border); border-radius: 999px; margin: 12px 0 16px; overflow: hidden; }
+    .comp-bar { height: 100%; border-radius: 999px; transition: width 0.35s ease; }
+    .comp-bar-navy { background: var(--navy); }
+    .comp-bar-gold { background: var(--gold); }
+    .comp-rows { display: grid; gap: 7px; }
+    .comp-row { display: flex; justify-content: space-between; font-size: 0.84rem; color: var(--slate); }
+    .comp-row span:last-child { font-weight: 600; color: var(--navy); }
+    .comp-row-total { border-top: 1px solid var(--border); padding-top: 7px; font-weight: 600; }
+    .comp-verdict { margin-top: 20px; padding: 14px 18px; border-radius: var(--radius); background: var(--gold-pale); border: 1px solid #edd8a0; font-size: 0.92rem; color: var(--navy); font-weight: 600; text-align: center; }
+
+    /* Fee estimator */
+    .fee-options { display: grid; grid-template-columns: 1fr; gap: 8px; margin-bottom: 16px; }
+    .fee-option { display: flex; align-items: center; gap: 9px; font-size: 0.86rem; color: var(--slate); cursor: pointer; padding: 7px 10px; border: 1px solid var(--border); border-radius: 8px; transition: border-color 0.15s, background 0.15s; }
+    .fee-option:hover { border-color: var(--gold); background: var(--gold-pale); }
+    .fee-option input { accent-color: var(--gold); }
+    .fee-result { background: var(--navy); color: var(--white); border-radius: var(--radius); padding: 14px 18px; text-align: center; font-size: 0.95rem; font-weight: 600; margin-bottom: 4px; }
+    .fee-result strong { font-family: 'Playfair Display', serif; font-size: 1.35rem; color: var(--gold-light); }
+
+    /* MTD checker */
+    .mtd-q { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 0.83rem; color: var(--slate); }
+    .mtd-q:last-of-type { border-bottom: none; margin-bottom: 8px; }
+    .mtd-yn { display: flex; gap: 12px; flex-shrink: 0; }
+    .mtd-yn label { display: flex; align-items: center; gap: 5px; cursor: pointer; font-weight: 600; color: var(--navy); }
+    .mtd-yn input { accent-color: var(--gold); }
+    .mtd-verdict { margin-top: 14px; padding: 14px 16px; border-radius: var(--radius); font-size: 0.86rem; line-height: 1.6; }
+    .mtd-verdict.green { background: var(--green-light); color: var(--green); border: 1px solid #bfe3d0; }
+    .mtd-verdict.amber { background: var(--amber-light); color: var(--amber); border: 1px solid #f3d7b3; }
+    .mtd-verdict.red { background: #fdeaea; color: #b42318; border: 1px solid #f2c4c0; }
+
+    /* Deadline reminders */
+    .deadline-list { display: grid; gap: 8px; margin-bottom: 18px; }
+    .deadline-item { display: flex; align-items: baseline; gap: 12px; font-size: 0.83rem; color: var(--slate); padding: 8px 12px; background: var(--off-white); border-radius: 8px; }
+    .deadline-item strong { color: var(--navy); font-size: 0.83rem; white-space: nowrap; min-width: 86px; }
+
+    @media (max-width: 960px) {
+      .tools-grid { grid-template-columns: 1fr; }
+      .comp-results { grid-template-columns: 1fr; }
+      .comp-input-row { flex-direction: column; align-items: stretch; }
+    }
 
     /* ─── FOOTER ─── */
     .footer { background: #08192e; color: rgba(255,255,255,0.7); }
@@ -526,6 +616,7 @@
       <a href="#services">Services</a>
       <a href="#mtd">MTD</a>
       <a href="#tax-rates">Tax Rates</a>
+      <a href="#tools">Free Tools</a>
       <a href="#resources">Resources</a>
       <a href="#testimonials">Reviews</a>
       <a href="#contact">Contact</a>
@@ -835,6 +926,151 @@
     <div style="text-align:center; margin-top:36px;">
       <p style="font-size:0.83rem; color:var(--slate-light);">Rates correct for 2026/27. Personal allowance tapers above £100,000 income.</p>
       <a class="btn btn-gold" href="#contact" style="margin-top:16px; display:inline-flex;">Get personalised tax advice →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FREE TOOLS -->
+<section class="tools-section" id="tools">
+  <div class="section-inner">
+    <div class="section-header center">
+      <div class="section-label">Free Tools · 2026/27 Tax Year</div>
+      <h2 class="section-title">Work It Out in 60 Seconds</h2>
+      <p class="section-sub">Quick answers using this year's rates — including April's dividend tax rise. Then talk to us about what the numbers mean for you.</p>
+    </div>
+
+    <!-- Sole trader vs Ltd comparator -->
+    <div class="tool-card tool-wide">
+      <div class="tool-head">
+        <span class="tool-icon">⚖️</span>
+        <div>
+          <h3>Sole trader or limited company?</h3>
+          <p>Estimate your take-home pay under each structure. The April 2026 dividend tax rise has shifted this maths for many business owners.</p>
+        </div>
+      </div>
+      <div class="comp-input">
+        <label for="compProfit">Your expected annual profit (before tax)</label>
+        <div class="comp-input-row">
+          <input type="range" id="compProfitRange" min="15000" max="250000" step="1000" value="60000" aria-label="Annual profit slider" />
+          <div class="comp-amount">£&nbsp;<input type="number" id="compProfit" value="60000" min="0" step="500" aria-label="Annual profit" /></div>
+        </div>
+      </div>
+      <div class="comp-results">
+        <div class="comp-col">
+          <div class="comp-col-title">Sole trader</div>
+          <div class="comp-takehome" id="stTakeHome">£—</div>
+          <div class="comp-bar-track"><div class="comp-bar comp-bar-navy" id="stBar"></div></div>
+          <div class="comp-rows">
+            <div class="comp-row"><span>Income tax</span><span id="stIT">£—</span></div>
+            <div class="comp-row"><span>Class 4 NI</span><span id="stNI">£—</span></div>
+            <div class="comp-row comp-row-total"><span>Total tax &amp; NI</span><span id="stTotal">£—</span></div>
+          </div>
+        </div>
+        <div class="comp-col">
+          <div class="comp-col-title">Limited company</div>
+          <div class="comp-takehome" id="ltdTakeHome">£—</div>
+          <div class="comp-bar-track"><div class="comp-bar comp-bar-gold" id="ltdBar"></div></div>
+          <div class="comp-rows">
+            <div class="comp-row"><span>Corporation tax</span><span id="ltdCT">£—</span></div>
+            <div class="comp-row"><span>Employer NI</span><span id="ltdENI">£—</span></div>
+            <div class="comp-row"><span>Personal tax on salary &amp; dividends</span><span id="ltdPT">£—</span></div>
+            <div class="comp-row comp-row-total"><span>Total tax &amp; NI</span><span id="ltdTotal">£—</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="comp-verdict" id="compVerdict"></div>
+      <p class="tool-note">Illustration only — assumes a £12,570 director salary with all remaining profit taken as dividends, no other income, no Employment Allowance, and England, Wales &amp; NI rates for 2026/27. The right structure depends on much more than tax alone.</p>
+      <button class="btn btn-gold" type="button" id="compCta">Get a personal structure review →</button>
+    </div>
+
+    <div class="tools-grid">
+      <!-- Fee estimator -->
+      <div class="tool-card">
+        <div class="tool-head">
+          <span class="tool-icon">💷</span>
+          <div>
+            <h3>Instant fee estimate</h3>
+            <p>Tick what you need and get an indicative monthly price range.</p>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="feeClientType">I am a…</label>
+          <select id="feeClientType">
+            <option value="soletrader">Sole trader / self-employed</option>
+            <option value="ltd">Limited company</option>
+            <option value="landlord">Landlord</option>
+            <option value="individual">Individual (personal tax only)</option>
+          </select>
+        </div>
+        <div class="fee-options" id="feeOptions">
+          <label class="fee-option"><input type="checkbox" value="sa" checked /> Self Assessment return</label>
+          <label class="fee-option"><input type="checkbox" value="accounts" /> Annual accounts</label>
+          <label class="fee-option"><input type="checkbox" value="vat" /> VAT returns</label>
+          <label class="fee-option"><input type="checkbox" value="payroll" /> Payroll</label>
+          <label class="fee-option"><input type="checkbox" value="bookkeeping" /> Bookkeeping</label>
+          <label class="fee-option"><input type="checkbox" value="mtd" /> MTD quarterly updates</label>
+        </div>
+        <div class="fee-result" id="feeResult">Select services to see an estimate</div>
+        <p class="tool-note">Indicative only — every quote is tailored to the size and complexity of your affairs.</p>
+        <button class="btn btn-outline tool-cta" type="button" id="feeCta">Request an exact quote →</button>
+      </div>
+
+      <!-- MTD readiness checker -->
+      <div class="tool-card">
+        <div class="tool-head">
+          <span class="tool-icon">📲</span>
+          <div>
+            <h3>MTD readiness check</h3>
+            <p>Quarterly digital filing is now live. Are you ready?</p>
+          </div>
+        </div>
+        <div class="mtd-q" data-q="scope1"><span>Are you a sole trader or landlord?</span><span class="mtd-yn"><label><input type="radio" name="mtdq1" value="1" /> Yes</label><label><input type="radio" name="mtdq1" value="0" /> No</label></span></div>
+        <div class="mtd-q" data-q="scope2"><span>Was your gross income from self-employment and/or property over £50,000?</span><span class="mtd-yn"><label><input type="radio" name="mtdq2" value="1" /> Yes</label><label><input type="radio" name="mtdq2" value="0" /> No</label></span></div>
+        <div class="mtd-q"><span>Do you keep records in accounting software (not paper or spreadsheets)?</span><span class="mtd-yn"><label><input type="radio" name="mtdq3" value="1" /> Yes</label><label><input type="radio" name="mtdq3" value="0" /> No</label></span></div>
+        <div class="mtd-q"><span>Is your bank feed connected to that software?</span><span class="mtd-yn"><label><input type="radio" name="mtdq4" value="1" /> Yes</label><label><input type="radio" name="mtdq4" value="0" /> No</label></span></div>
+        <div class="mtd-q"><span>Do you know your quarterly deadlines (7 Aug, 7 Nov, 7 Feb, 7 May)?</span><span class="mtd-yn"><label><input type="radio" name="mtdq5" value="1" /> Yes</label><label><input type="radio" name="mtdq5" value="0" /> No</label></span></div>
+        <button class="btn btn-gold tool-cta" type="button" id="mtdCheckBtn">Check my readiness</button>
+        <div class="mtd-verdict" id="mtdVerdict" style="display:none;"></div>
+      </div>
+
+      <!-- Deadline reminders -->
+      <div class="tool-card">
+        <div class="tool-head">
+          <span class="tool-icon">⏰</span>
+          <div>
+            <h3>Never miss a deadline</h3>
+            <p>Join our free reminder list — we'll email you before each HMRC deadline that applies to you.</p>
+          </div>
+        </div>
+        <div class="deadline-list">
+          <div class="deadline-item"><strong>31 July</strong><span>Second payment on account due</span></div>
+          <div class="deadline-item"><strong>5 October</strong><span>Register for Self Assessment (new)</span></div>
+          <div class="deadline-item"><strong>31 January</strong><span>Self Assessment filing &amp; payment</span></div>
+          <div class="deadline-item"><strong>7th monthly</strong><span>VAT &amp; MTD quarterly deadlines</span></div>
+        </div>
+        <div id="remindForm">
+          <div class="form-group">
+            <label for="remindEmail">Email address</label>
+            <input type="email" id="remindEmail" placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="remindType">Which deadlines apply to you?</label>
+            <select id="remindType">
+              <option>Self Assessment / sole trader</option>
+              <option>Limited company</option>
+              <option>Landlord</option>
+              <option>VAT-registered business</option>
+              <option>Employer / payroll</option>
+              <option>Not sure — all of them!</option>
+            </select>
+          </div>
+          <button class="btn btn-gold tool-cta" type="button" id="remindBtn">Add me to the list →</button>
+          <div class="tool-msg" id="remindMsg" style="display:none;"></div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:32px;">
+      <p style="font-size:0.83rem; color:var(--slate-light);">These tools give general estimates for 2026/27 and are not personal advice. For advice on your circumstances, <a href="#contact" style="color:var(--gold); font-weight:600;">book a free consultation</a>.</p>
     </div>
   </div>
 </section>
@@ -1184,31 +1420,31 @@
       <div class="form-card">
         <h3>Book a free consultation</h3>
         <p class="form-sub">Free · No commitment · In person, by phone, or by video call</p>
-        <form>
+        <form id="enquiryForm">
           <div class="form-row">
             <div class="form-group">
               <label for="name">Full Name *</label>
-              <input type="text" id="name" placeholder="Jane Smith" required />
+              <input type="text" id="name" name="name" placeholder="Jane Smith" required />
             </div>
             <div class="form-group">
               <label for="email">Email Address *</label>
-              <input type="email" id="email" placeholder="jane@example.com" required />
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
             </div>
           </div>
           <div class="form-row">
             <div class="form-group">
               <label for="phone">Phone Number *</label>
-              <input type="tel" id="phone" placeholder="07700 000000" required />
+              <input type="tel" id="phone" name="phone" placeholder="07700 000000" required />
             </div>
             <div class="form-group">
               <label for="postcode">Postcode or Town *</label>
-              <input type="text" id="postcode" placeholder="NG11" required />
+              <input type="text" id="postcode" name="postcode" placeholder="NG11" required />
             </div>
           </div>
           <div class="form-row">
             <div class="form-group">
               <label for="client-type">Type of Client</label>
-              <select id="client-type">
+              <select id="client-type" name="client_type">
                 <option value="">Please select…</option>
                 <option>Sole Trader / Self-Employed</option>
                 <option>Limited Company</option>
@@ -1221,7 +1457,7 @@
             </div>
             <div class="form-group">
               <label for="service">Service of Interest</label>
-              <select id="service">
+              <select id="service" name="service">
                 <option value="">Please select…</option>
                 <option>Self Assessment / Personal Tax</option>
                 <option>Company Accounts</option>
@@ -1239,11 +1475,11 @@
           </div>
           <div class="form-group">
             <label for="business">Business Name (if relevant)</label>
-            <input type="text" id="business" placeholder="Acme Ltd" />
+            <input type="text" id="business" name="business" placeholder="Acme Ltd" />
           </div>
           <div class="form-group">
             <label for="message">Your Message</label>
-            <textarea id="message" placeholder="Tell us a bit about what you need…"></textarea>
+            <textarea id="message" name="message" placeholder="Tell us a bit about what you need…"></textarea>
           </div>
           <div class="form-group">
             <label>Preferred Contact Method</label>
@@ -1263,7 +1499,7 @@
           </div>
           <div class="form-group">
             <label for="source">How did you hear about us?</label>
-            <select id="source">
+            <select id="source" name="how_heard">
               <option value="">Please select…</option>
               <option>Google / Search Engine</option>
               <option>Word of Mouth / Referral</option>
@@ -1277,7 +1513,9 @@
             <button type="submit" class="btn btn-gold">Send Enquiry →</button>
           </div>
           <p class="form-note">We'll respond within one working day. No commitment, no charge.</p>
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
         </form>
+        <div class="tool-msg" id="enquiryMsg" style="display:none;"></div>
       </div>
     </div>
   </div>
@@ -1401,9 +1639,9 @@ const modalContent = {
     body: `<p><strong>Employment Status</strong></p>
 <p>Getting employment status right is critical. Employees have full employment rights including unfair dismissal protection, statutory sick pay, maternity/paternity pay, and pension auto-enrolment. Workers have fewer rights but are entitled to the National Living Wage and holiday pay. The self-employed have the fewest protections but also fewer obligations for the engaging business.</p>
 <p><strong>National Living Wage — 2026/27</strong></p>
-<p>From April 2026 the National Living Wage (for workers aged 21 and over) is £12.21 per hour. Rates vary for younger workers and apprentices. Failure to pay the correct minimum wage carries significant penalties.</p>
+<p>From 1 April 2026 the National Living Wage (for workers aged 21 and over) is £12.71 per hour. Workers aged 18–20 must be paid at least £10.85, and 16–17 year olds and apprentices at least £8.00. Failure to pay the correct minimum wage carries significant penalties — HMRC actively enforces it.</p>
 <p><strong>Statutory Leave &amp; Pay</strong></p>
-<p>Employees are entitled to 28 days' annual leave (including bank holidays), statutory sick pay (SSP) of £116.75 per week for up to 28 weeks, and statutory maternity/paternity/shared parental pay. Dismissal for exercising these rights is automatically unfair.</p>
+<p>Employees are entitled to 28 days' annual leave (including bank holidays), statutory sick pay (SSP) of £123.25 per week for up to 28 weeks, and statutory maternity/paternity/shared parental pay. Important: from 6 April 2026, SSP is payable from the first day of sickness (the three waiting days are abolished) and the lower earnings limit has been removed, so all employees qualify regardless of income — a significant new cost for employers with hourly-paid staff. Dismissal for exercising these rights is automatically unfair.</p>
 <p><strong>Auto-Enrolment</strong></p>
 <p>Employers must enrol eligible workers (aged 22–state pension age, earning above £10,000 per year) into a qualifying pension scheme and pay a minimum of 3% employer contributions. Total minimum contributions are 8% (including at least 5% from the employee).</p>
 <p><strong>What we can do for you:</strong> We can advise on employment contracts, assist with payroll compliance, and help you navigate auto-enrolment obligations. Contact us before taking on your first member of staff.</p>`
@@ -1415,7 +1653,7 @@ const modalContent = {
 <p><strong>Benefits in Kind &amp; P11Ds</strong></p>
 <p>Taxable benefits provided to employees — such as private medical insurance, company cars, loans, or accommodation — must be reported annually on form P11D by 6 July following the tax year. Class 1A NICs of 13.8% are payable by the employer on the value of most benefits.</p>
 <p><strong>Company Cars</strong></p>
-<p>Company car tax is based on the car's list price multiplied by the appropriate percentage, determined by CO₂ emissions. Electric vehicles attract the lowest rates (currently 2% for 2026/27). Fuel benefit carries a separate charge and is rarely tax-efficient.</p>
+<p>Company car tax is based on the car's list price multiplied by the appropriate percentage, determined by CO₂ emissions. Electric vehicles attract the lowest rates (4% for 2026/27, rising by 1% each year). Fuel benefit carries a separate charge and is rarely tax-efficient.</p>
 <p><strong>Salary Sacrifice</strong></p>
 <p>Salary sacrifice schemes allow employees to give up part of their salary in exchange for non-cash benefits. The most tax-efficient schemes are electric vehicles, pensions, and cycle-to-work. Both employer and employee save NI contributions on the sacrificed amount.</p>
 <p><strong>Expenses</strong></p>
@@ -1485,7 +1723,7 @@ const modalContent = {
 <p><strong>Furnished Holiday Lettings</strong></p>
 <p>The Furnished Holiday Letting (FHL) tax regime was abolished from 6 April 2025. FHL properties are now treated as ordinary property income, meaning loss of access to capital allowances, BADR, and pension contribution qualifying income from FHL profits. Contact us to review your position.</p>
 <p><strong>Stamp Duty Land Tax (SDLT)</strong></p>
-<p>A 3% surcharge applies on purchases of additional residential properties. First-time buyers benefit from relief up to £500,000. SDLT planning — including the use of multiple dwellings relief — can produce significant savings on the right transactions.</p>
+<p>A 5% surcharge applies on purchases of additional residential properties. First-time buyers pay no SDLT on the first £300,000 of homes costing up to £500,000. Careful SDLT planning — for example around mixed-use classification and the timing of transactions — can produce significant savings on the right purchases.</p>
 <p><strong>Trusts</strong></p>
 <p>Trusts can be used for estate planning, protecting assets, and providing for dependants. The tax treatment of trusts is complex — different trust types carry different income tax, CGT and IHT treatments. Trust registration with HMRC is now required in most cases.</p>
 <p><strong>What we can do for you:</strong> We advise landlords and property investors on all aspects of property taxation, SDLT planning, and trust arrangements.</p>`
@@ -1495,7 +1733,7 @@ const modalContent = {
     body: `<p><strong>Choosing Your Business Structure</strong></p>
 <p>The main options are: sole trader (simplest, all profit taxed as personal income), partnership (two or more people sharing profits), and private limited company (Ltd). A limited company pays corporation tax at 19–25%, and profits are extracted as salary and/or dividends. The right structure depends on your expected profit level, risk appetite, and future plans.</p>
 <p><strong>Registering as Self-Employed</strong></p>
-<p>You must register with HMRC by 5 October following the end of your first trading year. You'll pay Class 2 and Class 4 NICs and file an annual Self Assessment return (or quarterly MTD updates if applicable). Late registration carries penalties.</p>
+<p>You must register with HMRC by 5 October following the end of your first trading year. You'll pay Class 4 NICs (Class 2 is now treated as paid automatically if your profits exceed £7,105) and file an annual Self Assessment return (or quarterly MTD updates if applicable). Late registration carries penalties.</p>
 <p><strong>Incorporating a Limited Company</strong></p>
 <p>Companies are registered at Companies House (usually within 24 hours online). You'll need a company name, registered address, at least one director, and share structure. The company must register for corporation tax within three months of starting to trade.</p>
 <p><strong>VAT Registration</strong></p>
@@ -1602,7 +1840,7 @@ const modalContent = {
     title: '🤝 Sole Trader vs Limited Company',
     body: `<p>Choosing the right business structure is one of the most important decisions you will make. Here is a plain-English comparison for 2026/27.</p>
 <p><strong>Sole Trader</strong></p>
-<p>All profits are taxed as your personal income at 20%, 40% or 45%, plus Class 4 NICs (9% up to £50,270, 2% above). Setup is simple and admin is minimal. You are personally liable for any business debts. If your profits are modest or you are just starting out, sole trader status is often simplest.</p>
+<p>All profits are taxed as your personal income at 20%, 40% or 45%, plus Class 4 NICs (6% on profits between £12,570 and £50,270, 2% above). Setup is simple and admin is minimal. You are personally liable for any business debts. If your profits are modest or you are just starting out, sole trader status is often simplest.</p>
 <p><strong>Limited Company</strong></p>
 <p>The company pays corporation tax on profits at 19–25%. You extract income as a salary (up to the NI threshold to minimise NI) plus dividends, which are taxed at lower rates than income. You also benefit from limited liability — your personal assets are protected if the business fails. The trade-off is more administration: annual accounts, a corporation tax return, and confirmation statements at Companies House.</p>
 <p><strong>When does incorporation save tax?</strong></p>
@@ -1705,4 +1943,348 @@ function openModal(id) {
   if (!data) return;
   document.getElementById('infoModalTitle').textContent = data.title;
   document.getElementById('infoModalBody').innerHTML = data.body;
-  document.getElementById('infoModal').style.display = 'block'
+  document.getElementById('infoModal').style.display = 'block';
+  document.body.style.overflow = 'hidden';
+}
+
+function closeInfoModal() {
+  document.getElementById('infoModal').style.display = 'none';
+  document.body.style.overflow = '';
+}
+
+document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeInfoModal(); });
+
+/* ═══════════════════════════════════════════════════════════════
+   LEAD CAPTURE — Formspree
+   Paste your Formspree form endpoint below (from formspree.io →
+   your form → "Integration"). It looks like:
+   https://formspree.io/f/abcdwxyz
+   ═══════════════════════════════════════════════════════════════ */
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
+const FALLBACK_EMAIL = 'mailroom@amgirling.co.uk';
+
+function formspreeReady() {
+  return FORMSPREE_ENDPOINT.indexOf('YOUR_FORM_ID') === -1;
+}
+
+async function postLead(data) {
+  const res = await fetch(FORMSPREE_ENDPOINT, {
+    method: 'POST',
+    headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+    body: JSON.stringify(data)
+  });
+  if (!res.ok) throw new Error('Formspree responded ' + res.status);
+  return res;
+}
+
+function sendLeadByEmail(data) {
+  const labels = {
+    name: 'Name',
+    email: 'Email',
+    phone: 'Phone',
+    postcode: 'Postcode or town',
+    client_type: 'Type of client',
+    service: 'Service of interest',
+    business: 'Business name',
+    message: 'Message',
+    'contact-pref': 'Preferred contact method',
+    'call-time': 'Best time to call',
+    how_heard: 'How they heard about us'
+  };
+  const body = Object.keys(labels)
+    .map(function (key) { return labels[key] + ': ' + (data[key] || ''); })
+    .join('\n');
+  const subject = data._subject || ('New website enquiry - ' + (data.name || 'unknown'));
+  window.location.href = 'mailto:' + FALLBACK_EMAIL +
+    '?subject=' + encodeURIComponent(subject) +
+    '&body=' + encodeURIComponent(body);
+}
+
+/* ── Contact form ── */
+(function () {
+  const form = document.getElementById('enquiryForm');
+  if (!form) return;
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    const btn = form.querySelector('button[type="submit"]');
+    const msg = document.getElementById('enquiryMsg');
+    const fallbackData = Object.fromEntries(new FormData(form).entries());
+    fallbackData._subject = 'New website enquiry - ' + (fallbackData.name || 'unknown');
+    fallbackData.lead_source = 'Contact form';
+    if (!formspreeReady()) {
+      sendLeadByEmail(fallbackData);
+      msg.className = 'tool-msg ok';
+      msg.style.display = 'block';
+      msg.innerHTML = '<strong>Your email app should open with the enquiry filled in.</strong><br>Please review it, then press send.';
+      return;
+      msg.className = 'tool-msg err';
+      msg.style.display = 'block';
+      msg.textContent = 'Our online form is being updated — please call us on 0115 921 4035 or email info@girlingsandco.co.uk instead.';
+      return;
+    }
+    const data = Object.fromEntries(new FormData(form).entries());
+    data._subject = 'New website enquiry — ' + (data.name || 'unknown');
+    data.lead_source = 'Contact form';
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+    try {
+      await postLead(data);
+      form.style.display = 'none';
+      msg.className = 'tool-msg ok';
+      msg.style.display = 'block';
+      msg.innerHTML = '<strong>Thank you — your enquiry has been sent.</strong><br>We\'ll be in touch within one working day.';
+    } catch (err) {
+      msg.className = 'tool-msg err';
+      msg.style.display = 'block';
+      msg.textContent = 'Something went wrong sending your enquiry. Please call us on 0115 921 4035 or try again.';
+      btn.disabled = false;
+      btn.textContent = 'Send Enquiry →';
+    }
+  });
+})();
+
+/* ── Helper: prefill and jump to the contact form ── */
+function prefillContact(service, message) {
+  const svc = document.getElementById('service');
+  const msg = document.getElementById('message');
+  if (svc) {
+    for (const opt of svc.options) {
+      if (opt.text === service) { svc.value = opt.value || opt.text; opt.selected = true; break; }
+    }
+  }
+  if (msg && !msg.value) msg.value = message;
+  document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+}
+
+/* ═══ TOOL 1: Sole trader vs limited company (2026/27) ═══ */
+const TAX = {
+  PA: 12570,
+  PA_TAPER_START: 100000,
+  BASIC_BAND: 37700,          // taxable income
+  HIGHER_LIMIT: 125140,       // taxable income
+  RATES: [0.20, 0.40, 0.45],
+  DIV_ALLOWANCE: 500,
+  DIV_RATES: [0.1075, 0.3575, 0.3935],  // from 6 April 2026
+  C4_LOWER: 12570, C4_UPPER: 50270, C4_MAIN: 0.06, C4_UPPER_RATE: 0.02,
+  ENI_THRESHOLD: 5000, ENI_RATE: 0.15,
+  CT_SMALL: 0.19, CT_MAIN: 0.25, CT_LOWER: 50000, CT_UPPER: 250000
+};
+
+function personalAllowance(income) {
+  if (income <= TAX.PA_TAPER_START) return TAX.PA;
+  return Math.max(0, TAX.PA - Math.floor((income - TAX.PA_TAPER_START) / 2));
+}
+
+function incomeTaxOn(taxable) {
+  let t = 0;
+  t += Math.min(taxable, TAX.BASIC_BAND) * TAX.RATES[0];
+  t += Math.min(Math.max(taxable - TAX.BASIC_BAND, 0), TAX.HIGHER_LIMIT - TAX.BASIC_BAND) * TAX.RATES[1];
+  t += Math.max(taxable - TAX.HIGHER_LIMIT, 0) * TAX.RATES[2];
+  return t;
+}
+
+function class4NI(profit) {
+  let ni = 0;
+  ni += Math.min(Math.max(profit - TAX.C4_LOWER, 0), TAX.C4_UPPER - TAX.C4_LOWER) * TAX.C4_MAIN;
+  ni += Math.max(profit - TAX.C4_UPPER, 0) * TAX.C4_UPPER_RATE;
+  return ni;
+}
+
+function corpTax(p) {
+  if (p <= 0) return 0;
+  if (p <= TAX.CT_LOWER) return p * TAX.CT_SMALL;
+  if (p >= TAX.CT_UPPER) return p * TAX.CT_MAIN;
+  return p * TAX.CT_MAIN - (TAX.CT_UPPER - p) * (3 / 200);  // marginal relief
+}
+
+function dividendTax(divTaxable, positionInBands) {
+  let tax = 0, pos = positionInBands, remaining = divTaxable;
+  const allow = Math.min(TAX.DIV_ALLOWANCE, remaining);
+  pos += allow; remaining -= allow;   // allowance is 0% but uses band space
+  const bounds = [[TAX.BASIC_BAND, TAX.DIV_RATES[0]], [TAX.HIGHER_LIMIT, TAX.DIV_RATES[1]], [Infinity, TAX.DIV_RATES[2]]];
+  for (const [upper, rate] of bounds) {
+    if (remaining <= 0) break;
+    const amt = Math.min(Math.max(upper - pos, 0), remaining);
+    tax += amt * rate; pos += amt; remaining -= amt;
+  }
+  return tax;
+}
+
+function fmt(n) { return '£' + Math.round(n).toLocaleString('en-GB'); }
+
+function runComparison() {
+  const profit = Math.max(0, Number(document.getElementById('compProfit').value) || 0);
+
+  // Sole trader
+  const stPA = personalAllowance(profit);
+  const stIT = incomeTaxOn(Math.max(0, profit - stPA));
+  const stNI = class4NI(profit);
+  const stTake = profit - stIT - stNI;
+
+  // Limited company: £12,570 salary, remainder as dividends
+  const salary = Math.min(TAX.PA, profit);
+  const eni = Math.max(0, salary - TAX.ENI_THRESHOLD) * TAX.ENI_RATE;
+  const ctProfit = Math.max(0, profit - salary - eni);
+  const ct = corpTax(ctProfit);
+  const divs = ctProfit - ct;
+  const totalIncome = salary + divs;
+  const pa = personalAllowance(totalIncome);
+  const salaryTaxable = Math.max(0, salary - pa);
+  const paLeft = Math.max(0, pa - salary);
+  const divTaxable = Math.max(0, divs - paLeft);
+  const pt = incomeTaxOn(salaryTaxable) + dividendTax(divTaxable, salaryTaxable);
+  const ltdTake = salary + divs - pt;
+
+  document.getElementById('stTakeHome').textContent = fmt(stTake);
+  document.getElementById('stIT').textContent = fmt(stIT);
+  document.getElementById('stNI').textContent = fmt(stNI);
+  document.getElementById('stTotal').textContent = fmt(stIT + stNI);
+  document.getElementById('ltdTakeHome').textContent = fmt(ltdTake);
+  document.getElementById('ltdCT').textContent = fmt(ct);
+  document.getElementById('ltdENI').textContent = fmt(eni);
+  document.getElementById('ltdPT').textContent = fmt(pt);
+  document.getElementById('ltdTotal').textContent = fmt(ct + eni + pt);
+
+  const maxTake = Math.max(stTake, ltdTake, 1);
+  document.getElementById('stBar').style.width = (stTake / maxTake * 100) + '%';
+  document.getElementById('ltdBar').style.width = (ltdTake / maxTake * 100) + '%';
+
+  const diff = Math.round(Math.abs(stTake - ltdTake));
+  const verdict = document.getElementById('compVerdict');
+  if (diff < 250) {
+    verdict.textContent = 'On these figures the two structures are broadly level — the decision comes down to liability, admin and your plans.';
+  } else if (ltdTake > stTake) {
+    verdict.textContent = 'On these figures a limited company could leave you around ' + fmt(diff) + ' a year better off — but weigh that against extra admin and accountancy costs.';
+  } else {
+    verdict.textContent = 'On these figures staying a sole trader could leave you around ' + fmt(diff) + ' a year better off, with far simpler admin.';
+  }
+}
+
+(function () {
+  const num = document.getElementById('compProfit');
+  const range = document.getElementById('compProfitRange');
+  if (!num) return;
+  num.addEventListener('input', function () { range.value = num.value; runComparison(); });
+  range.addEventListener('input', function () { num.value = range.value; runComparison(); });
+  document.getElementById('compCta').addEventListener('click', function () {
+    prefillContact('Tax Planning & Advice',
+      'I used your sole trader vs limited company tool (profit around ' + fmt(Number(num.value)) + ') and would like a personal structure review.');
+  });
+  runComparison();
+})();
+
+/* ═══ TOOL 2: Fee estimator ═══
+   EDIT THESE PRICES — indicative monthly ranges in £ (+VAT).
+   Adjust each [low, high] pair to match your actual pricing. */
+const FEE_PRICES = {
+  sa:          { label: 'Self Assessment return',  soletrader: [20, 35],  ltd: [20, 35],  landlord: [20, 40],  individual: [15, 30] },
+  accounts:    { label: 'Annual accounts',         soletrader: [30, 55],  ltd: [75, 130], landlord: [25, 50],  individual: null },
+  vat:         { label: 'VAT returns',             soletrader: [25, 45],  ltd: [25, 45],  landlord: [25, 45],  individual: null },
+  payroll:     { label: 'Payroll',                 soletrader: [15, 40],  ltd: [15, 40],  landlord: null,      individual: null },
+  bookkeeping: { label: 'Bookkeeping',             soletrader: [50, 150], ltd: [50, 150], landlord: [40, 100], individual: null },
+  mtd:         { label: 'MTD quarterly updates',   soletrader: [20, 40],  ltd: null,      landlord: [20, 40],  individual: null }
+};
+
+function runFeeEstimate() {
+  const type = document.getElementById('feeClientType').value;
+  const boxes = document.querySelectorAll('#feeOptions input:checked');
+  let lo = 0, hi = 0, picked = [], unavailable = [];
+  boxes.forEach(function (b) {
+    const svc = FEE_PRICES[b.value];
+    const band = svc[type];
+    if (band) { lo += band[0]; hi += band[1]; picked.push(svc.label); }
+    else unavailable.push(svc.label);
+  });
+  const out = document.getElementById('feeResult');
+  if (!picked.length) {
+    out.innerHTML = 'Select services to see an estimate';
+  } else {
+    out.innerHTML = 'Typically <strong>£' + lo + '–£' + hi + '</strong> per month +VAT';
+  }
+  document.getElementById('feeCta').dataset.summary = picked.join(', ');
+  return picked;
+}
+
+(function () {
+  const sel = document.getElementById('feeClientType');
+  if (!sel) return;
+  sel.addEventListener('change', runFeeEstimate);
+  document.querySelectorAll('#feeOptions input').forEach(function (b) { b.addEventListener('change', runFeeEstimate); });
+  document.getElementById('feeCta').addEventListener('click', function () {
+    const summary = this.dataset.summary || 'general services';
+    prefillContact('Multiple Services / Not Sure Yet',
+      'I used your fee estimator and would like an exact quote for: ' + summary + '.');
+  });
+  runFeeEstimate();
+})();
+
+/* ═══ TOOL 3: MTD readiness checker ═══ */
+(function () {
+  const btn = document.getElementById('mtdCheckBtn');
+  if (!btn) return;
+  btn.addEventListener('click', function () {
+    const get = function (n) {
+      const el = document.querySelector('input[name="' + n + '"]:checked');
+      return el ? Number(el.value) : null;
+    };
+    const q = [get('mtdq1'), get('mtdq2'), get('mtdq3'), get('mtdq4'), get('mtdq5')];
+    const v = document.getElementById('mtdVerdict');
+    v.style.display = 'block';
+    if (q.some(function (x) { return x === null; })) {
+      v.className = 'mtd-verdict amber';
+      v.textContent = 'Answer all five questions to get your result.';
+      return;
+    }
+    const inScope = q[0] === 1 && q[1] === 1;
+    const readiness = q[2] + q[3] + q[4];
+    if (!inScope) {
+      v.className = 'mtd-verdict green';
+      v.innerHTML = '<strong>You\'re likely not in scope for MTD for Income Tax yet.</strong> The threshold drops to £30,000 in April 2027 — worth preparing early. <a href="#contact" style="color:inherit; font-weight:700;">Ask us what applies to you →</a>';
+    } else if (readiness === 3) {
+      v.className = 'mtd-verdict green';
+      v.innerHTML = '<strong>You look MTD-ready.</strong> The main risk now is process — we can review your setup and handle the quarterly submissions for you. <a href="#contact" style="color:inherit; font-weight:700;">Book a free review →</a>';
+    } else if (readiness >= 1) {
+      v.className = 'mtd-verdict amber';
+      v.innerHTML = '<strong>You\'re in scope and partly ready.</strong> There are gaps to close before your next quarterly deadline. HMRC\'s penalty regime starts April 2027 — get set up while there\'s a grace period. <a href="#contact" style="color:inherit; font-weight:700;">Book a free MTD consultation →</a>';
+    } else {
+      v.className = 'mtd-verdict red';
+      v.innerHTML = '<strong>You\'re in scope and not yet set up.</strong> You\'re required to keep digital records and file quarterly now. Don\'t panic — we can get you compliant quickly. <a href="#contact" style="color:inherit; font-weight:700;">Get urgent MTD help →</a>';
+    }
+  });
+})();
+
+/* ═══ TOOL 4: Deadline reminder signup ═══ */
+(function () {
+  const btn = document.getElementById('remindBtn');
+  if (!btn) return;
+  btn.addEventListener('click', async function () {
+    const email = document.getElementById('remindEmail').value.trim();
+    const type = document.getElementById('remindType').value;
+    const msg = document.getElementById('remindMsg');
+    msg.style.display = 'block';
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+      msg.className = 'tool-msg err';
+      msg.textContent = 'Please enter a valid email address.';
+      return;
+    }
+    if (!formspreeReady()) {
+      msg.className = 'tool-msg err';
+      msg.textContent = 'Signups are being set up — please call 0115 921 4035 and we\'ll add you manually.';
+      return;
+    }
+    btn.disabled = true; btn.textContent = 'Adding…';
+    try {
+      await postLead({ email: email, deadline_types: type, lead_source: 'Deadline reminder signup', _subject: 'New deadline reminder signup' });
+      msg.className = 'tool-msg ok';
+      msg.innerHTML = '<strong>You\'re on the list.</strong> We\'ll email you ahead of each deadline that applies to you.';
+      btn.style.display = 'none';
+    } catch (err) {
+      msg.className = 'tool-msg err';
+      msg.textContent = 'Something went wrong — please try again or call 0115 921 4035.';
+      btn.disabled = false; btn.textContent = 'Add me to the list →';
+    }
+  });
+})();
+</script>
+</body>
+</html>
